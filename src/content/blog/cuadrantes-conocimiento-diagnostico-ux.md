@@ -1,6 +1,6 @@
 ---
 title: "Diagnóstico UX: los cuatro cuadrantes del conocimiento para saber qué investigar"
-subtitle: "Antes de evaluar tu app, decide qué necesitas saber"
+subtitle: "Ubica qué sabes y qué no sabes de tu producto para saber hacia dónde preguntar"
 seoTitle: "Diagnóstico UX: 4 cuadrantes para saber qué investigar"
 description: "Antes de una evaluación UX, define qué necesitas saber. En tiempos de IA, los cuatro cuadrantes te ayudan a elegir el research UX y dónde invertir."
 category: "UX · DIAGNÓSTICO"
