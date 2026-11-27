@@ -5,7 +5,7 @@ seoTitle: "Diagnóstico UX: 4 cuadrantes para saber qué investigar"
 description: "Antes de una evaluación UX, define qué necesitas saber. En tiempos de IA, los cuatro cuadrantes te ayudan a elegir el research UX y dónde invertir."
 category: "UX · DIAGNÓSTICO"
 pubDate: 2026-11-27
-readingTime: 6
+readingTime: 7
 cover:
   src: "/images/blog/cuadrantes-conocimiento-ux/og.png"
   width: 1200
@@ -16,7 +16,11 @@ showCover: false
 draft: false
 ---
 
-Un diagnóstico UX empieza antes de abrir la app. Primero hay que saber qué pregunta quieres responder, porque de esa pregunta depende qué tipo de evaluación UX o de research UX te conviene hacer. Si la pregunta es difusa, la revisión también lo será: terminas con una lista larga de observaciones y sin saber por dónde empezar.
+Si estás construyendo una app con IA, o una herramienta para tu empresa, seguro te pasó esto: avanzas rápido, pero en algún momento no tienes claro qué revisar, qué mejorar primero ni dónde poner el presupuesto.
+
+Con la IA es fácil conseguir respuestas. Lo difícil es saber qué preguntar. Muchas veces la pregunta que te haces vale más que cualquier respuesta que te pueda dar una IA.
+
+Con un diagnóstico UX pasa lo mismo: empieza antes de abrir la app. Primero hay que saber qué pregunta quieres responder, porque de esa pregunta depende qué tipo de evaluación UX o de research UX te conviene hacer. Si la pregunta es difusa, la revisión también lo será: terminas con una lista larga de observaciones y sin saber por dónde empezar.
 
 Para ordenar esa pregunta usamos en Uxuaria los cuatro cuadrantes del conocimiento en UX. Es una herramienta simple: separa lo que ya sabes de lo que todavía no sabes, y a cada cuadrante le corresponde una forma distinta de actuar.
 
@@ -27,6 +31,8 @@ Este artículo amplía una de las secciones de nuestra [guía completa para diag
 Con inteligencia artificial hoy se puede investigar, prototipar y construir más rápido que hace pocos años. Por eso mismo, decidir dónde vamos a poner nuestros esfuerzos se volvió un factor clave: es lo que determina cómo vamos a usar la IA.
 
 Antes de elegir una herramienta, conviene definir en qué elementos vamos a hacer foco. De ese foco depende cuáles son las herramientas más importantes para tu caso y dónde vas a poner el presupuesto. Los cuatro cuadrantes sirven para eso: te muestran qué parte del problema ya está resuelta, cuál necesita evidencia y cuál todavía no conoces.
+
+Por eso, en cada cuadrante te dejamos un prompt de ejemplo. Todos parten de una pregunta concreta, porque una IA responde tan bien como le preguntas.
 
 ## De dónde vienen los cuadrantes
 
