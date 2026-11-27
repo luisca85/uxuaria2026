@@ -2,10 +2,10 @@
 title: "Diagnóstico UX: los cuatro cuadrantes del conocimiento para saber qué investigar"
 subtitle: "Antes de evaluar tu app, decide qué necesitas saber"
 seoTitle: "Diagnóstico UX: 4 cuadrantes para saber qué investigar"
-description: "Antes de una evaluación UX, define qué necesitas saber. Los cuatro cuadrantes del conocimiento te ayudan a elegir el research UX adecuado para tu app."
+description: "Antes de una evaluación UX, define qué necesitas saber. En tiempos de IA, los cuatro cuadrantes te ayudan a elegir el research UX y dónde invertir."
 category: "UX · DIAGNÓSTICO"
 pubDate: 2026-11-27
-readingTime: 4
+readingTime: 6
 cover:
   src: "/images/blog/cuadrantes-conocimiento-ux/og.png"
   width: 1200
@@ -22,6 +22,12 @@ Para ordenar esa pregunta usamos en Uxuaria los cuatro cuadrantes del conocimien
 
 Este artículo amplía una de las secciones de nuestra [guía completa para diagnosticar la experiencia de tus usuarios](/blog/guia-diagnostico-ux-app-lista-usuarios-reales).
 
+## Por qué esta pregunta pesa más en tiempos de IA
+
+Con inteligencia artificial hoy se puede investigar, prototipar y construir más rápido que hace pocos años. Por eso mismo, decidir dónde vamos a poner nuestros esfuerzos se volvió un factor clave: es lo que determina cómo vamos a usar la IA.
+
+Antes de elegir una herramienta, conviene definir en qué elementos vamos a hacer foco. De ese foco depende cuáles son las herramientas más importantes para tu caso y dónde vas a poner el presupuesto. Los cuatro cuadrantes sirven para eso: te muestran qué parte del problema ya está resuelta, cuál necesita evidencia y cuál todavía no conoces.
+
 ## De dónde vienen los cuadrantes
 
 La distinción entre lo conocido y lo desconocido la popularizó Donald Rumsfeld en 2002. Existen versiones aplicadas a diseño y a requisitos de producto, como el [Knowns and Unknowns Framework del UX Strategy Kit de Merck](https://strategykit.liquid.emd.design/methods/knowns-and-unknowns-framework/). La Ventana de Johari (Luft e Ingham, 1955) es un antecedente parecido, aunque cruza lo que sabe una persona de sí misma con lo que saben los demás. La adaptación a diagnóstico UX es nuestra.
@@ -36,6 +42,14 @@ Son hechos confirmados con datos o con investigación previa. Por ejemplo: el 60
 
 **Cómo se aborda:** es conocimiento que pasó de ser una hipótesis a tener un alto grado de confirmación. Lo que sigue es accionar con algún nivel de ejecución de diseño.
 
+**Con apoyo de IA:** la IA puede acelerar esa ejecución, por ejemplo con prototipos para validar la solución antes de programarla o con variantes de diseño y de textos para probar. Las decisiones de dirección siguen siendo del equipo.
+
+<div class="post-note" role="note">
+
+> **Prompt de ejemplo:** Sabemos con datos que el 60% de nuestros usuarios abandona el carrito en el paso de envío. Propón tres variantes de diseño para ese paso que reduzcan la fricción. Para cada una, describe qué cambia en la pantalla, escribe los textos y explica qué hipótesis valida. No cambies el resto del checkout.
+
+</div>
+
 ### Lo que sabemos que desconocemos
 
 Son preguntas o hipótesis claras que todavía no investigamos. Aquí hay dos tipos de información que podemos desconocer: cuantitativa y cualitativa. La información cuantitativa nos dice qué sucedió, pero no cómo ni por qué. La información cualitativa nos entrega lo que hay detrás de ese dato cuantitativo.
@@ -43,6 +57,14 @@ Son preguntas o hipótesis claras que todavía no investigamos. Aquí hay dos ti
 Un ejemplo: el abandono en las visitas del sitio web aumentó un 30%. Eso es lo que sabemos. Lo que desconocemos es por qué aumentó.
 
 **Cómo se aborda:** en este caso, la información cualitativa es la clave, y la estrategia indicada es un test con usuarios.
+
+**Con apoyo de IA:** la IA puede ayudarte a cruzar y resumir los datos cuantitativos para decidir dónde mirar, y a transcribir, ordenar y etiquetar las sesiones del test. El test lo siguen haciendo personas reales, y la IA ayuda a ordenar lo que muestran.
+
+<div class="post-note" role="note">
+
+> **Prompt de ejemplo:** Te paso las transcripciones de cinco sesiones de test con usuarios en las que pedimos [describe la tarea]. El abandono de esa página aumentó un 30% y queremos entender por qué. Agrupa lo que dijeron e hicieron los participantes por tema, indica cuántos mencionaron cada uno y cita la frase textual que lo respalda. No agregues causas que no aparezcan en las transcripciones.
+
+</div>
 
 ### Lo que desconocemos que sabemos
 
@@ -52,22 +74,38 @@ Y no solo pasa en diseño. Hay equipos que están más cerca del cliente, como v
 
 **Cómo se aborda:** lo mejor siempre es ir a lo personal. Acercarnos a las personas que están en contacto con los clientes y tratar de obtener esa información.
 
+**Con apoyo de IA:** puedes usar IA para agrupar por tema los tickets de soporte, las notas de ventas o las transcripciones de llamadas, y llegar a esas conversaciones con preguntas más precisas. Igual conviene hablar con las personas, porque buena parte del contexto que tienen no está escrito en ningún lado.
+
+<div class="post-note" role="note">
+
+> **Prompt de ejemplo:** Te paso una exportación de los tickets de soporte de los últimos tres meses. Agrúpalos por motivo de contacto, ordénalos de más a menos frecuente y dame dos ejemplos textuales de cada grupo. Al final, sugiere cinco preguntas para conversar con el equipo de soporte sobre los grupos más frecuentes.
+
+</div>
+
 ### Lo que no sabemos que desconocemos
 
 Son los puntos ciegos totales: comportamientos ocultos, usos inesperados, barreras invisibles. Por ejemplo: descubrir que los usuarios comparten una misma cuenta entre toda su familia.
 
 **Cómo se aborda:** con investigación exploratoria, es decir, entrevistas y observación. Es el cuadrante donde el research UX aporta lo que ninguna lista de chequeo puede anticipar.
 
+**Con apoyo de IA:** la IA sirve para preparar las guías de entrevista y para sintetizar lo que salga de las entrevistas y la observación. El contacto con personas reales sigue siendo la fuente, porque un punto ciego aparece justamente donde nadie lo esperaba. Como decimos en [otro artículo](/blog/prompt-ear-no-es-disenar): escuchar primero, con personas. Sintetizar después, con IA.
+
+<div class="post-note" role="note">
+
+> **Prompt de ejemplo:** Vamos a entrevistar a [tipo de usuario] que usan nuestra app de [categoría]. Prepara una guía de entrevista de 45 minutos para entender cómo, cuándo y con quién usan la app en su día a día. Usa preguntas abiertas, evita las que sugieran una respuesta y no preguntes por funciones específicas del producto.
+
+</div>
+
 ## Qué evaluación UX corresponde a cada cuadrante
 
 <div class="post-table" role="region" aria-label="Tabla: qué evaluación UX corresponde a cada cuadrante" tabindex="0">
 
-| Cuadrante | Qué tienes | Qué hacer |
-| --- | --- | --- |
-| Lo que sabemos que sabemos | Un dato confirmado | Pasar a la ejecución de diseño |
-| Lo que sabemos que desconocemos | Un dato cuantitativo sin su porqué | Test con usuarios para obtener información cualitativa |
-| Lo que desconocemos que sabemos | Información dispersa en la empresa | Acercarte a quienes están en contacto con los clientes |
-| Lo que no sabemos que desconocemos | Puntos ciegos | Investigación exploratoria: entrevistas y observación |
+| Cuadrante | Qué tienes | Qué hacer | Con apoyo de IA |
+| --- | --- | --- | --- |
+| Lo que sabemos que sabemos | Un dato confirmado | Pasar a la ejecución de diseño | Prototipos y variantes para validar antes de programar |
+| Lo que sabemos que desconocemos | Un dato cuantitativo sin su porqué | Test con usuarios para obtener información cualitativa | Cruzar datos y ordenar las sesiones del test |
+| Lo que desconocemos que sabemos | Información dispersa en la empresa | Acercarte a quienes están en contacto con los clientes | Agrupar tickets, notas y llamadas por tema |
+| Lo que no sabemos que desconocemos | Puntos ciegos | Investigación exploratoria: entrevistas y observación | Preparar entrevistas y sintetizar hallazgos |
 
 </div>
 
