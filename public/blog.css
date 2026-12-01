@@ -491,16 +491,17 @@
   gap: 20px;
   align-items: flex-start;
   max-width: 760px;
-  margin: 0 auto 80px;
+  /* The newsletter block follows it: same 40px gap as in guides */
+  margin: 0 auto 40px;
   padding: 32px;
   border: 1px solid var(--ux-color-border-soft);
   border-radius: var(--ux-radius-card);
 }
 
-/* Guides: in the reading column, next to the index */
+/* Guides: in the reading column, next to the index; the column gap spaces it */
 .post-guide__main .post-author {
   max-width: none;
-  margin: 0 0 80px;
+  margin: 0;
 }
 
 .post-author__name {
@@ -516,6 +517,21 @@
   font-size: var(--ux-size-small);
   line-height: 25.6px;
 }
+
+/* ===== NEWSLETTER (spec 20-boletin) ===== */
+.blog-listing > .newsletter { margin-top: 40px; }
+
+/* Same width, padding and outer margins as .post-author, which sits above it */
+.post-newsletter .newsletter {
+  max-width: 760px;
+  margin: 0 auto 80px;
+}
+
+.post-newsletter .newsletter,
+.post-guide__main .newsletter { padding: 32px; }
+
+/* Guides: in the reading column, under the author */
+.post-guide__main .newsletter { margin-bottom: 80px; }
 
 /* ===== RELATED ===== */
 .post-related {
@@ -640,6 +656,9 @@
   .post-card--featured .post-card__content { padding: 0 4px 8px; }
   .post-author { margin-inline: 16px; padding: 24px; }
   .post-guide__main .post-author { margin-inline: 0; }
+  .post-newsletter .newsletter { margin-inline: 16px; }
+  .post-newsletter .newsletter,
+  .post-guide__main .newsletter { padding: 24px; }
   .post-related { padding-block: 56px; }
   /* Same reading width as a regular article; site.css loads after this file */
   .post-guide.page-container { padding-inline: 16px; }

@@ -4,6 +4,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import BlogCard from '../../components/BlogCard.astro';
 import ClosingCta from '../../components/ClosingCta.astro';
 import GuideToc from '../../components/GuideToc.astro';
+import NewsletterSignup from '../../components/NewsletterSignup.astro';
 import PostAuthor from '../../components/PostAuthor.astro';
 import { getPosts, longDate, isoDate, type Post } from '../../lib/blog';
 
@@ -57,7 +58,7 @@ const jsonLd = {
   legacyStyles={false}
 >
   <Fragment slot="head">
-    <link rel="stylesheet" href="/blog.css?v=20261201" />
+    <link rel="stylesheet" href="/blog.css?v=20261201d" />
     <meta property="article:published_time" content={isoDate(pubDate)} />
     <meta property="article:author" content="https://uxuaria.com/#luis" />
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
@@ -101,8 +102,9 @@ const jsonLd = {
           <article class="post-body post-body--guide">
             <Content />
           </article>
-          {/* In guides it stays in the reading column, next to the index */}
+          {/* In guides they stay in the reading column, next to the index */}
           <PostAuthor />
+          <NewsletterSignup origin="articulo" />
         </div>
       </div>
     ) : (
@@ -111,7 +113,14 @@ const jsonLd = {
       </article>
     )}
 
-    {!isGuide && <PostAuthor />}
+    {!isGuide && (
+      <>
+        <PostAuthor />
+        <div class="post-newsletter">
+          <NewsletterSignup origin="articulo" />
+        </div>
+      </>
+    )}
 
     {related.length > 0 && (
       <section class="post-related" aria-label="Más artículos">

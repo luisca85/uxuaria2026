@@ -1,0 +1,49 @@
+---
+// Newsletter signup to the Brevo list (spec 20-boletin).
+// Posts to /api/boletin; public/newsletter.js enhances it with fetch. One per page.
+interface Props {
+  // Where it was shown, sent to GA4 with newsletter_signup
+  origin: string;
+  title?: string;
+  text?: string;
+}
+
+const {
+  origin,
+  title = 'Recibe lo nuevo del blog en tu correo',
+  text = 'Ideas sobre UX, IA y producto digital, sin tecnicismos. Un correo cuando publicamos algo nuevo, y te das de baja cuando quieras.',
+} = Astro.props;
+const id = `newsletter-${origin}`;
+---
+<section class="newsletter" aria-labelledby={`${id}-title`}>
+  <div class="newsletter__copy">
+    <h2 class="newsletter__title" id={`${id}-title`}>{title}</h2>
+    <p class="newsletter__text">{text}</p>
+  </div>
+  <form class="newsletter__form" action="/api/boletin" method="post" data-newsletter data-origin={origin} novalidate>
+    <div class="newsletter__row">
+      <label class="visually-hidden" for={`${id}-email`}>Tu email</label>
+      <input
+        class="newsletter__input"
+        id={`${id}-email`}
+        type="email"
+        name="email"
+        placeholder="tu@email.com"
+        autocomplete="email"
+        required
+        aria-describedby={`${id}-status`}
+      />
+      {/* Honeypot: hidden from people and screen readers */}
+      <div class="newsletter__trap" aria-hidden="true">
+        <label for={`${id}-website`}>No completar</label>
+        <input id={`${id}-website`} type="text" name="website" tabindex="-1" autocomplete="off" />
+      </div>
+      <button type="submit" class="pill-button newsletter__button">Suscribirme</button>
+    </div>
+    <p class="newsletter__legal">
+      Al suscribirte aceptas nuestra <a href="/privacidad/">política de privacidad</a>.
+    </p>
+    <p class="newsletter__status" id={`${id}-status`} role="status" aria-live="polite"></p>
+  </form>
+</section>
+<script src="/newsletter.js?v=20261201" is:inline></script>
