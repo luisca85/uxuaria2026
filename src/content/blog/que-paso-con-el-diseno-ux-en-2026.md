@@ -18,6 +18,7 @@ cardImage:
   alt: "Luis Romero mirando a cámara con un lápiz digital en la mano, junto al título ¿Qué pasó con el diseño UX en el 2026?"
 ogImage: "/images/blog/que-paso-con-el-diseno-ux-en-2026/og.jpg"
 featured: true
+type: guide
 ---
 
 La contratación de puestos de UX Design tocó su punto mínimo este año. A los juniors les cuesta cada vez más conseguir su primer empleo, y hoy pocos clientes pagan por el simple hecho de que les diseñes una pantalla.
@@ -92,7 +93,7 @@ Se dice que hay dos habilidades que los diseñadores se van a reservar para los 
 
 Gracias por leer. Soy Luis, y espero que nos veamos el año que viene con más contenido y más cosas sobre diseño. ¿Qué cambió en tu trabajo este año? Cuéntalo en los comentarios del video.
 
-## Fuentes
+### Fuentes
 
 - Lenny Rachitsky, estado del mercado laboral de producto: [lennysnewsletter.com](https://www.lennysnewsletter.com/p/state-of-the-product-job-market-in)
 - Jakob Nielsen, ritmo de progreso de la IA en UX: [jakobnielsenphd.substack.com](https://jakobnielsenphd.substack.com/p/ai-ux-progress-rate)
