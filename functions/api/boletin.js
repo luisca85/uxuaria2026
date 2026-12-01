@@ -11,9 +11,12 @@
  * éxito y no se toca Brevo).
  *
  * Variables del proyecto (Cloudflare Pages → Settings → Variables and secrets):
- *   BREVO_API_KEY  secreto  API key v3 de Brevo
- *   BREVO_LIST_ID  opcional id de la lista (por defecto 6, "Lista Marketing")
- * Sin BREVO_API_KEY responde 503 `no_configurado`: nunca finge haber suscripto.
+ *   BOLETIN_BREVO_API_KEY secreto  API key v3 de Brevo, restringida a contactos.
+ *                  No usa BREVO_API_KEY, que quedó de la misma integración vieja.
+ *   BOLETIN_LIST_ID opcional id de la lista (por defecto 6, "Lista Marketing").
+ *                  No usa BREVO_LIST_ID: esa variable quedó de una integración
+ *                  vieja del formulario de contacto y apunta a otra lista (3).
+ * Sin BOLETIN_BREVO_API_KEY responde 503 `no_configurado`: nunca finge haber suscripto.
  */
 
 const DEFAULT_LIST_ID = 6;
@@ -63,10 +66,10 @@ function respond(request, status, error) {
 }
 
 async function addContact(env, email) {
-  const listId = Number(env.BREVO_LIST_ID) || DEFAULT_LIST_ID;
+  const listId = Number(env.BOLETIN_LIST_ID) || DEFAULT_LIST_ID;
   const r = await fetch('https://api.brevo.com/v3/contacts', {
     method: 'POST',
-    headers: { 'api-key': env.BREVO_API_KEY, 'Content-Type': 'application/json', Accept: 'application/json' },
+    headers: { 'api-key': env.BOLETIN_BREVO_API_KEY, 'Content-Type': 'application/json', Accept: 'application/json' },
     body: JSON.stringify({ email, listIds: [listId], updateEnabled: true }),
   });
   // 201 created, 204 updated
@@ -77,7 +80,7 @@ async function addContact(env, email) {
 }
 
 export async function onRequestPost({ request, env }) {
-  if (!env.BREVO_API_KEY) return respond(request, 503, 'no_configurado');
+  if (!env.BOLETIN_BREVO_API_KEY) return respond(request, 503, 'no_configurado');
 
   let form;
   try {
