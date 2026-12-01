@@ -24,6 +24,8 @@ La contratación de puestos de UX Design tocó su punto mínimo este año. A los
 
 Este artículo es la versión escrita de mi primer video en YouTube. Cuento lo que pasó con el diseño UX hasta este 2026 y lo que creo que puede pasar de aquí en adelante.
 
+<figure class="article-video"><iframe class="article-video__frame" src="https://www.youtube-nocookie.com/embed/Xq0pZattf28" title="Video de YouTube: ¿Qué pasó con el diseño UX en 2026?" width="1280" height="720" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></figure>
+
 ## De dónde venimos
 
 Para entender dónde estamos en 2026 hay que hacer un poco de memoria.
