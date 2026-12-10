@@ -101,6 +101,7 @@ const faqs = [
   ['¿Es realmente gratis?', 'Sí. El diagnóstico y el reporte inicial no tienen costo y no te comprometen a contratar nada.'],
   ['¿Tengo que contratarlos después?', 'No. El diagnóstico no te compromete a nada y el reporte es tuyo.'],
   ['¿Sirve para mi producto?', 'Sí, si es un producto digital: SaaS, app, sitio web o MVP, hecho con IA o con desarrollo tradicional.'],
+  ['¿Trabajan con empresas de mi país?', 'Sí. Trabajamos de forma remota con startups y empresas de Latinoamérica y de otros países de habla hispana.'],
   ['¿Cuál es la diferencia entre el diagnóstico y una auditoría UX completa?', 'El diagnóstico es una primera lectura de lo más importante. El servicio completo cubre más flujos y suma investigación con usuarios reales, mediante entrevistas y pruebas de usabilidad.'],
   ['¿Reemplaza las pruebas con usuarios?', 'No. El diagnóstico es una revisión experta. Las entrevistas y las pruebas de usabilidad con usuarios reales son parte del servicio completo.'],
   ['¿Qué necesitan de mí?', 'La dirección de tu producto, una llamada de 30 minutos y un usuario de prueba si requiere inicio de sesión. Si tienes datos de uso, también ayudan.'],
@@ -123,7 +124,7 @@ const jsonLd = [
     description: 'Revisión de tu producto digital con un reporte inicial de los problemas de experiencia que conviene resolver primero.',
     url,
     provider: { '@type': 'Organization', name: 'Uxuaria', url: 'https://uxuaria.com' },
-    areaServed: 'Latinoamérica',
+    areaServed: ['Latinoamérica', 'España'],
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD', description: 'Diagnóstico y reporte inicial sin costo, para proyectos que califican' },
   },
   {
@@ -143,8 +144,8 @@ const jsonLd = [
 ];
 ---
 <BaseLayout
-  title="Diagnóstico UX gratis para tu producto digital | Uxuaria"
-  description="Revisamos tu producto digital y te entregamos un reporte inicial con los problemas de experiencia que conviene resolver primero. Gratis y sin compromiso."
+  title="Consultoría UX: diagnóstico gratis de tu producto | Uxuaria"
+  description="Consultoría UX para empresas de LATAM y habla hispana. Revisamos tu producto digital y te entregamos un reporte inicial gratis, sin compromiso."
   legacyStyles={false}
 >
   <Fragment slot="head">
@@ -175,7 +176,7 @@ const jsonLd = [
             <img src="/images/home/chevron-forward.svg" width="24" height="24" alt="" />
           </a>
         </div>
-        <p class="service-hero__note">Para SaaS, apps, sitios web y MVP, hechos con IA o con desarrollo tradicional. Revisamos cada solicitud para confirmar que podemos aportarte algo útil.</p>
+        <p class="service-hero__note">Para startups y empresas de fintech y SaaS de LATAM y países de habla hispana, con apps, sitios web y MVP hechos con IA o con desarrollo tradicional. Revisamos cada solicitud para confirmar que podemos aportarte algo útil.</p>
       </div>
     </section>
 

@@ -2,7 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArrowLink from '../../components/ArrowLink.astro';
 import ClosingCta from '../../components/ClosingCta.astro';
-import { SERVICES } from '../../lib/services';
+import { SERVICES, serviceHref } from '../../lib/services';
 import { BOOKING_URL } from '../../lib/booking';
 
 // Services hub (spec 17-servicios-hub): /servicios/ had Search Console impressions and redirected to /#servicios
@@ -17,11 +17,26 @@ const SYMBOLS = {
 } as const;
 const diagnosisUrl = (cta: string) => `/diagnostico/?cta=${cta}`;
 
+// Cases linked from the hub (copy and figures as in src/content/portfolio)
+const cases = [
+  { label: 'Monge Pay: plataforma de pagos con más de 150 mil usuarios activos', href: '/portafolio/monge-pay' },
+  { label: 'WeLink: marketplace con 130 mil visitantes en cinco países europeos', href: '/portafolio/we-link' },
+  { label: 'Greenify: más de 40 problemas de conversión y retención detectados', href: '/portafolio/greenify' },
+];
+
+const faqs = [
+  ['¿Trabajan con empresas de mi país?', 'Sí. Trabajamos de forma remota con startups y empresas de Latinoamérica y de otros países de habla hispana. Nuestra base está en Buenos Aires.'],
+  ['¿Es realmente gratis el diagnóstico?', 'Sí. El diagnóstico y el reporte inicial no tienen costo y no te comprometen a contratar nada.'],
+  ['¿Cuánto cuesta el servicio completo?', 'Se cotiza con una propuesta según el alcance. Cuéntanos de tu producto y la armamos contigo.'],
+  ['¿Tengo que tener el producto lanzado?', 'No. También trabajamos con MVP y con prototipos hechos con IA.'],
+  ['¿Qué necesitan de mí para empezar?', 'La dirección de tu producto, una llamada de 30 minutos y un usuario de prueba si requiere inicio de sesión. Si tienes datos de uso, también ayudan.'],
+];
+
 const jsonLd = [
   {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: 'Servicios de diseño UX/UI de Uxuaria',
+    name: 'Consultoría y diseño UX/UI de Uxuaria',
     itemListElement: SERVICES.map((service, index) => ({
       '@type': 'ListItem',
       position: index + 1,
@@ -30,7 +45,8 @@ const jsonLd = [
         name: service.name,
         description: service.summary,
         url: new URL(service.href, 'https://uxuaria.com').href,
-        provider: { '@type': 'Organization', name: 'Uxuaria', url: 'https://uxuaria.com' },
+        provider: { '@type': 'Organization', '@id': 'https://uxuaria.com/#organization', name: 'Uxuaria', url: 'https://uxuaria.com' },
+        areaServed: ['Latinoamérica', 'España'],
       },
     })),
   },
@@ -45,8 +61,8 @@ const jsonLd = [
 ];
 ---
 <BaseLayout
-  title="Servicios de diseño UX/UI para startups | Uxuaria"
-  description="Diagnóstico UX, design systems AI ready, diseño de producto AI-native y rescate de MVP hecho con IA: servicios de diseño UX/UI para startups de fintech y SaaS."
+  title="Consultoría y diseño UX/UI para empresas en LATAM | Uxuaria"
+  description="Diagnóstico UX, design systems AI ready, producto AI-native y rescate de MVP hecho con IA. Para empresas de LATAM y países de habla hispana."
   legacyStyles={false}
 >
   <Fragment slot="head">
@@ -63,8 +79,8 @@ const jsonLd = [
           <span class="page-breadcrumb__separator" aria-hidden="true">›</span>
           <span class="badge service-hero__badge" aria-current="page">Servicios</span>
         </nav>
-        <h1 class="service-hero__title">Servicios de diseño UX/UI para startups</h1>
-        <p class="service-hero__lead">Desde detectar qué frena a tus usuarios hasta convertir tu prototipo hecho con IA en un producto que escala. Elige por dónde empezar.</p>
+        <h1 class="service-hero__title">Consultoría y diseño UX/UI para empresas de LATAM y habla hispana</h1>
+        <p class="service-hero__lead">Ayudamos a startups y empresas de fintech, SaaS y plataformas digitales de LATAM y de países de habla hispana a que su producto se use, se entienda y convierta. Trabajamos de forma remota desde Buenos Aires, con más de 15 años de experiencia. Elige por dónde empezar.</p>
         <div class="service-hero__actions">
           <a href={BOOKING_URL} target="_blank" rel="noopener" class="pill-button service-hero__cta" data-track="cta_servicios_hero">Agenda una llamada</a>
           <a href={diagnosisUrl('servicios_hero')} class="service-hero__link" data-track="cta_servicios_hero_diagnostico">
@@ -102,6 +118,48 @@ const jsonLd = [
           </li>
         ))}
       </ol>
+    </section>
+
+    <section class="service-section page-container" aria-labelledby="empezar-title">
+      <div class="service-head">
+        <p class="service-head__eyebrow">Cómo empezar</p>
+        <h2 class="service-head__title" id="empezar-title">Empieza con un diagnóstico UX gratuito</h2>
+        <p class="service-head__text service-head__text--wide">Cuéntanos de tu producto respondiendo unas preguntas rápidas. Si tu proyecto califica, conversamos 30 minutos, recorremos tu flujo principal pantalla por pantalla y te entregamos un reporte inicial con los problemas ordenados por severidad. Es gratis y no te compromete a contratar nada.</p>
+        <ArrowLink label="Ver cómo funciona el diagnóstico" href={serviceHref('diagnostico')} align="start" track="servicios_como_empezar" />
+      </div>
+    </section>
+
+    <section class="service-section page-container" aria-labelledby="casos-title">
+      <div class="service-head">
+        <p class="service-head__eyebrow">Casos</p>
+        <h2 class="service-head__title" id="casos-title">Productos que ya diseñamos</h2>
+        <p class="service-head__text service-head__text--wide">Fintech, marketplaces y apps con IA, con usuarios reales y resultados que se pueden medir.</p>
+      </div>
+      <ul class="service-links">
+        {cases.map((item) => (
+          <li>
+            <a href={item.href} class="service-link">
+              <span class="service-link__label">{item.label}</span>
+              <img class="service-link__arrow" src="/images/home/arrow-right.svg" width="48" height="48" alt="" />
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="service-section service-section--faq page-container" aria-labelledby="faq-title">
+      <div class="service-head">
+        <p class="service-head__eyebrow">Antes de escribirnos</p>
+        <h2 class="service-head__title" id="faq-title">Preguntas frecuentes</h2>
+      </div>
+      <div class="faq">
+        {faqs.map(([question, answer], i) => (
+          <details class="faq__item" open={i === 0}>
+            <summary class="faq__question">{question}</summary>
+            <p class="faq__answer">{answer}</p>
+          </details>
+        ))}
+      </div>
     </section>
 
     <ClosingCta

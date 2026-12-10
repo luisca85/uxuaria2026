@@ -37,3 +37,16 @@ A partir del mismo diagnóstico:
 - **Datos estructurados de la home**: nodo `Organization` "Uxuaria" (`#organization`) con fundador `#luis`; la persona suma `worksFor`.
 
 - **FAQ oculto de la home**: se quitó el `FAQPage` de los datos estructurados (decisión de Luis, 2026-11-13). Sus cuatro preguntas no se veían en la página y repetían "diseñador UX freelance" y una afirmación de exclusividad.
+
+## Tercera tanda (2026-12-10)
+
+Pedido por Luis a partir de la auditoría SEO con Search Console y GA4 (7 sep al 7 dic 2026). Objetivo: posicionar a Uxuaria como consultora y agencia de diseño para empresas de LATAM y países de habla hispana, manteniendo fintech y SaaS como especialidad. Copy en español neutro, primera persona plural.
+
+- **Home**: title "Consultora de diseño UX para empresas en LATAM | Uxuaria"; description, og:description y H1 ("Consultora de diseño de experiencia de usuario para empresas de LATAM y habla hispana") alineados. Se quita "AI-native" del title, la meta y el H1. El JSON-LD de la persona suma Chile, Perú y España a `areaServed`, y la descripción de `Organization` pasa a "empresas y startups". Copy del hero aprobado por Luis en el chat el 2026-12-10.
+- **`/servicios/`**: title "Consultoría y diseño UX/UI para empresas en LATAM | Uxuaria", description nueva, H1 "Consultoría y diseño UX/UI para empresas de LATAM y habla hispana" y subtítulo más largo. Suma tres secciones con clases existentes (`service-head`, `service-links`, `faq`): "Empieza con un diagnóstico UX gratuito", "Productos que ya diseñamos" (Monge Pay, WeLink y Greenify, con las cifras de sus casos) y "Preguntas frecuentes". Sin CSS nuevo. El `ItemList` suma `areaServed` y el `@id` de la organización. No lleva `FAQPage` (ver decisión del 2026-11-13).
+- **`/servicios/investigacion/`**: title "Consultoría UX: diagnóstico gratis de tu producto | Uxuaria", description nueva, nota del hero con el público (empresas y startups de fintech y SaaS de LATAM y habla hispana) y una pregunta nueva en el FAQ ("¿Trabajan con empresas de mi país?"). El H1 no cambia (decisión del 2026-11-05).
+- **A CONFIRMAR**: duración del diagnóstico (ninguna página la indica), rango de precios del servicio completo, lista de países que se quieren nombrar en el sitio.
+
+### A medir
+
+Comparar en Search Console 28 días antes y después de publicar, con base del 7 sep al 7 dic: `/servicios/` (posición 37,5, 179 impresiones, 0 clics), `/servicios/investigacion/` (posición 18, 3 impresiones), y las consultas "consultoría ux" (posición 34,9, 70 impresiones) y "consultora ux" (posición 29,6, 75 impresiones).
