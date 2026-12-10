@@ -637,6 +637,167 @@
 
 .post-body--guide h3 { scroll-margin-top: calc(var(--ux-header-height) + 24px); }
 
+/* ===== COMPARISON CARDS =====
+   Two option cards side by side, stacked on mobile */
+.post-compare {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.post-compare__card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 24px;
+  border: 1px solid var(--ux-color-border-soft);
+  border-radius: var(--ux-radius-card);
+  background: var(--ux-color-surface-soft);
+  font-size: var(--ux-size-small);
+  line-height: 25.6px;
+}
+
+.post-compare__title { font-size: var(--ux-size-body); }
+
+/* ===== TASK CHART =====
+   Two 1-to-5 scales per task, grouped by time saved. Static HTML, no chart library.
+   The group shows in its title, its colour and the dot shape */
+:root {
+  --ux-chart-group-1: #1D4ED8;
+  --ux-chart-group-2: #92400E;
+  --ux-chart-group-3: #7E22CE;
+  --ux-chart-track: rgba(0, 0, 0, .12);
+  --ux-chart-dot: 12px;
+}
+
+.task-chart {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 8px 0;
+}
+
+.task-chart__chart {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 24px;
+  border: 1px solid var(--ux-color-border-soft);
+  border-radius: var(--ux-radius-frame);
+  font-size: var(--ux-size-meta);
+  line-height: 1.4;
+}
+
+.task-chart__head,
+.task-chart__row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: center;
+}
+
+.task-chart__head {
+  align-items: end;
+  color: var(--ux-color-text-muted);
+  font-family: var(--ux-font-mono);
+  font-size: var(--ux-size-label);
+}
+
+.task-chart__ticks {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+  padding-top: 4px;
+  border-top: 1px solid var(--ux-color-border-soft);
+}
+
+.task-chart__group {
+  --group-color: var(--ux-chart-group-1);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.task-chart__group--2 { --group-color: var(--ux-chart-group-2); }
+.task-chart__group--3 { --group-color: var(--ux-chart-group-3); }
+
+.task-chart__group-title {
+  padding-bottom: 6px;
+  border-bottom: 2px solid var(--group-color);
+  color: var(--group-color);
+  font-size: var(--ux-size-small);
+  font-weight: 700;
+}
+
+.task-chart__group-range {
+  color: var(--ux-color-text-muted);
+  font-weight: 400;
+}
+
+.task-chart__scale { display: block; }
+
+/* Shown only on mobile, where the column labels are hidden */
+.task-chart__scale-label {
+  display: none;
+  color: var(--ux-color-text-muted);
+  font-family: var(--ux-font-mono);
+  font-size: var(--ux-size-label);
+}
+
+.task-chart__track {
+  position: relative;
+  display: block;
+  height: 20px;
+  background: linear-gradient(var(--ux-chart-track), var(--ux-chart-track)) center / 100% 2px no-repeat;
+}
+
+.task-chart__dot {
+  position: absolute;
+  top: 50%;
+  left: var(--pos);
+  width: var(--ux-chart-dot);
+  height: var(--ux-chart-dot);
+  border-radius: 50%;
+  background: var(--group-color);
+  transform: translate(-50%, -50%);
+}
+
+.task-chart__group--2 .task-chart__dot { border-radius: 2px; }
+.task-chart__group--3 .task-chart__dot { border-radius: 0; transform: translate(-50%, -50%) rotate(45deg); }
+
+.task-chart__value {
+  position: absolute;
+  top: 50%;
+  left: calc(var(--pos) + var(--ux-chart-dot));
+  font-family: var(--ux-font-mono);
+  font-size: var(--ux-size-label);
+  transform: translateY(-50%);
+}
+
+.task-chart__data summary {
+  cursor: pointer;
+  font-size: var(--ux-size-small);
+  text-decoration: underline;
+}
+
+.task-chart__data .post-table { margin-top: 12px; }
+
+.task-chart figcaption {
+  color: var(--ux-color-text-muted);
+  font-size: var(--ux-size-small);
+  line-height: 25.6px;
+}
+
+@media (max-width: 640px) {
+  .post-compare { grid-template-columns: minmax(0, 1fr); }
+  .task-chart__chart { padding: 16px; }
+  .task-chart__head { display: none; }
+  .task-chart__row { grid-template-columns: minmax(0, 1fr); gap: 4px; padding-bottom: 8px; }
+  .task-chart__task { font-weight: 500; }
+  .task-chart__scale { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 8px; align-items: center; }
+  .task-chart__scale-label { display: block; }
+}
+
 /* ===== RESPONSIVE =====
    Provisional until the mobile frames exist (spec 12-blog-redesign) */
 @media (max-width: 1100px) {
