@@ -13,7 +13,7 @@ cover:
   alt: "Imagen de marca de Uxuaria"
 showCover: false
 ogImage: "/images/og-uxuaria.jpg"
-draft: true
+draft: false
 type: guide
 summary:
   - "La IA abarató la ejecución. El valor está en decidir qué construir."
@@ -27,9 +27,7 @@ Diseñar una app hoy es muy diferente a como la diseñábamos hace apenas cinco 
 
 En Uxuaria vemos que, por eso, muchos posibles clientes sacan del medio a diseñadores y desarrolladores para llevar sus productos al mercado. Esto tiene un impacto directo en el precio, la rapidez y la calidad.
 
-Este artículo te explica dónde está el costo real en el desarrollo de un proyecto, para que sepas qué estás pagando y, cuando elijas una agencia, lo hagas con criterios útiles para ti y para tu emprendimiento. En resumen: se entrega más rápido, la mayoría de las agencias no bajó sus tarifas y el valor pasó de dibujar la interfaz a decidir qué construir. Para la elección en sí, tienes una guía aparte: [cómo elegir una agencia de diseño UX](/blog/como-elegir-consultora-diseno-ux-confiable).
-
-Está escrito para founders con una idea ya validada que necesitan llevarla a producto. Si estás armando una primera versión un fin de semana con herramientas de IA, probablemente todavía no necesitas un diseñador. Más abajo te cuento cuándo sí.
+Este artículo te explica dónde está el costo real en el desarrollo de un proyecto, para que sepas qué estás pagando y, cuando elijas una agencia, lo hagas con criterios útiles para ti y para tu emprendimiento.
 
 ## ¿Cuánto cuesta hoy una app o una landing?
 
@@ -171,22 +169,21 @@ La encuesta mide cuánto se usa la IA y cuánto tiempo ahorra a quien la usa. No
 
 ## ¿Qué hace un diseñador UX y dónde está el valor?
 
-El trabajo de un diseñador UX tiene seis partes. Esta tabla las cruza con lo que mide la encuesta de NN/g. Los números entre paréntesis son el cambio en el tiempo de la tarea (1 es mucho más corto, 5 mucho más largo).
+El trabajo de un diseñador UX tiene cinco partes. Esta tabla las cruza con lo que mide la encuesta de NN/g. Los números entre paréntesis son el cambio en el tiempo de la tarea (1 es mucho más corto, 5 mucho más largo).
 
-<div class="post-table" role="region" aria-label="Tabla: las seis partes del trabajo de un diseñador UX y lo que dice la encuesta de NN/g" tabindex="0">
+<div class="post-table" role="region" aria-label="Tabla: las cinco partes del trabajo de un diseñador UX y lo que dice la encuesta de NN/g" tabindex="0">
 
 | Parte | Qué incluye | Qué dice la encuesta de NN/g |
 | --- | --- | --- |
-| 1. Entender el negocio | Objetivos, mercado, restricciones y qué métrica debe moverse | Sin dato en la encuesta |
-| 2. Investigar | Entrevistas, investigación de escritorio y análisis de datos | Investigación de escritorio (1,47) y análisis de datos propios (1,56) están en el grupo que más se acelera. Entrevistar usuarios (2,12) está en el que menos |
-| 3. Definir | Quién es el usuario, qué funciones entran y qué se prioriza | Sin dato en la encuesta |
-| 4. Diseñar la solución | Flujos, pantallas, textos y design system | Crear diseños (1,83) está en el grupo intermedio. Textos de interfaz (1,58) está en el que más se acelera |
-| 5. Validar | Evaluar diseños y probarlos con usuarios | Evaluar diseños (2,10) y probar con usuarios (2,21) están entre los que menos se aceleran |
-| 6. Acompañar la construcción | Entregar piezas listas, revisar que se construya lo decidido y ajustar | Escribir código (1,28) y depurarlo (1,40) están entre los que más se aceleran |
+| 1. Investigar | Entrevistas, investigación de escritorio y análisis de datos | Investigación de escritorio (1,47) y análisis de datos propios (1,56) están en el grupo que más se acelera. Entrevistar usuarios (2,12) está en el que menos |
+| 2. Definir | Quién es el usuario, qué funciones entran y qué se prioriza | Sin dato en la encuesta |
+| 3. Diseñar la solución | Flujos, pantallas, textos y design system | Crear diseños (1,83) está en el grupo intermedio. Textos de interfaz (1,58) está en el que más se acelera |
+| 4. Validar | Evaluar diseños y probarlos con usuarios | Evaluar diseños (2,10) y probar con usuarios (2,21) están entre los que menos se aceleran |
+| 5. Acompañar la construcción | Entregar piezas listas, revisar que se construya lo decidido y ajustar | Escribir código (1,28) y depurarlo (1,40) están entre los que más se aceleran |
 
 </div>
 
-Las partes 1 y 3 no tienen una tarea equivalente en la encuesta. Ahí no tenemos datos, y el valor que les asignamos es criterio de Uxuaria.
+La parte 2 (Definir) no tiene una tarea equivalente en la encuesta. Ahí no tenemos datos, y el valor que le asignamos es criterio de Uxuaria.
 
 ### Lo que pagas cuando pagas UX
 
