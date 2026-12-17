@@ -13,6 +13,7 @@ cover:
   height: 720
   alt: "Los cinco niveles de adopción de IA en una empresa, de la adopción espontánea a AI Native"
 ogImage: "/images/blog/niveles-adopcion-ia-empresa/og.jpg"
+featured: true
 type: guide
 draft: false
 summary:

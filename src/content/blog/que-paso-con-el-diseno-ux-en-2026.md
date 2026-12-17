@@ -17,7 +17,6 @@ cardImage:
   height: 720
   alt: "Luis Romero mirando a cámara con un lápiz digital en la mano, junto al título ¿Qué pasó con el diseño UX en el 2026?"
 ogImage: "/images/blog/que-paso-con-el-diseno-ux-en-2026/og.jpg"
-featured: true
 type: guide
 ---
 
