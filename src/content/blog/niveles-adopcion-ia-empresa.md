@@ -5,7 +5,7 @@ seoTitle: "Los 5 niveles de adopción de IA en una empresa | Uxuaria Blog"
 description: "Cinco niveles de adopción de IA en una empresa, cómo se ven en el día a día y una tabla para autodiagnosticar en qué etapa está la tuya, área por área."
 excerpt: "La IA ya está en tu empresa, aunque nadie lo haya decidido. Cinco niveles para reconocer en qué etapa está, quién empuja la adopción y dónde queda el conocimiento que se produce."
 category: "IA · EMPRESAS"
-pubDate: 2026-12-18
+pubDate: 2026-12-17
 readingTime: 9
 cover:
   src: "/images/blog/niveles-adopcion-ia-empresa/og.jpg"
@@ -14,7 +14,7 @@ cover:
   alt: "Los cinco niveles de adopción de IA en una empresa, de la adopción espontánea a AI Native"
 ogImage: "/images/blog/niveles-adopcion-ia-empresa/og.jpg"
 type: guide
-draft: true
+draft: false
 summary:
   - "Por qué la IA ya está en tu empresa, aunque nadie lo haya decidido."
   - "Los cinco niveles de adopción y cómo se ve cada uno en el día a día."
