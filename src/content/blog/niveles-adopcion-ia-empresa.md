@@ -17,7 +17,7 @@ type: guide
 draft: false
 summary:
   - "Por qué la IA ya está en tu empresa, aunque nadie lo haya decidido."
-  - "Los cinco niveles de adopción y cómo se ve cada uno en el día a día."
+  - "Los cinco niveles de adopción, cómo se ve cada uno y qué preguntarte para reconocerlo."
   - "Qué se pierde cuando la adopción ocurre sola y qué se gana cuando se dirige."
   - "Quién empuja la adopción: la base, la dirección o las dos."
   - "Una tabla para ubicar a tu empresa, área por área."
@@ -42,15 +42,17 @@ Para usarlas como autodiagnóstico, conviene tener cuatro preguntas a mano:
 - ¿Hacia dónde quiere ir?
 - ¿Cómo quiere recorrer ese camino?
 
-Hay dos cosas más que ayudan a leer el recorrido. La primera es que un área puede estar en un nivel y otra área en otro. La segunda es que cada nivel responde una pregunta distinta sobre el lugar de la IA en la empresa:
+Hay dos cosas más que ayudan a leer el recorrido. La primera es que un área puede estar en un nivel y otra área en otro. La segunda es que, en cada nivel, la IA ocupa un lugar distinto en la empresa:
 
-- **Nivel 1.** ¿Qué me sirve a mí? La IA es una herramienta personal.
-- **Nivel 2.** ¿Qué le sirve a mi equipo? Es una herramienta de equipo.
-- **Nivel 3.** ¿Qué le sirve a la empresa? Es una herramienta institucional.
-- **Nivel 4.** ¿Qué cambia en lo que recibe el cliente? Es un componente del servicio.
-- **Nivel 5.** ¿Qué empresa somos si asumimos la IA? Es el fundamento de la empresa.
+- **Nivel 1.** La IA es una herramienta personal.
+- **Nivel 2.** Es una herramienta de equipo.
+- **Nivel 3.** Es una herramienta institucional.
+- **Nivel 4.** Es un componente del servicio.
+- **Nivel 5.** Es el fundamento de la empresa.
 
 Hasta el nivel 3, la IA cambia cómo trabaja la empresa. Desde el nivel 4, cambia lo que la empresa entrega.
+
+En cada nivel vas a encontrar cómo se ve en el día a día y algunas preguntas para hacerte sobre tu empresa.
 
 ## Los cinco niveles y cómo se ven en el día a día
 
@@ -60,11 +62,15 @@ Nadie decidió nada a nivel empresa. Algunas personas usan ChatGPT, Gemini o Cla
 
 **Cómo se ve:** una persona resolviendo un problema con ChatGPT en su puesto, sin que nadie más lo sepa.
 
+**Pregúntate:** ¿sabes si alguien de tu equipo usa ChatGPT, Gemini o Claude? ¿Para qué? ¿Con su propia cuenta?
+
 ### Nivel 2. Adopción por equipos
 
 Alguien resolvió un problema con IA y ahora todo su equipo usa esa solución. Se arman sistemas propios para problemas comunes y, en la mayoría de los casos, la empresa ya paga las suscripciones. Sigue siendo una solución local: la empresa todavía no tiene una política.
 
 **Cómo se ve:** un equipo que trabaja con su propia forma de usar la IA, que los otros equipos desconocen.
+
+**Pregúntate:** ¿hay algún equipo que ya armó su propia forma de trabajar con IA? ¿Los demás equipos lo saben? ¿Alguien lo documentó?
 
 ### Nivel 3. Política interna
 
@@ -74,11 +80,15 @@ En este nivel cambia cómo trabaja la empresa. El cliente puede notar efectos, c
 
 **Cómo se ve:** herramientas definidas para toda la empresa, capacitaciones y procesos internos automatizados. Un cliente que no sabe nada de IA vería la misma oferta, entregada más rápido o mejor hecha.
 
+**Pregúntate:** ¿has definido reglas de uso para la IA? ¿Das capacitaciones? ¿Pagas una herramienta de IA para todo tu equipo, o cada persona usa su propia suscripción?
+
 ### Nivel 4. IA hacia afuera
 
 La IA deja de ser solo una herramienta de trabajo y pasa a ser un componente del servicio. La empresa se pregunta cómo van a cambiar sus servicios con IA y toma decisiones de producto o servicio a partir de eso. La usa como base para crear ofertas nuevas o rehacer entregas existentes. El cambio hacia afuera es buscado, y el cliente suele notarlo. La empresa mantiene la estructura con la que nació, y la IA se suma a lo que ya hacía.
 
 **Cómo se ve:** un cliente que no sabe nada de IA vería una oferta distinta o una entrega rehecha. Si se quitara la IA, el servicio seguiría existiendo, con menos valor.
+
+**Pregúntate:** ¿lanzaste algún servicio o producto nuevo gracias a la IA? ¿Tu cliente nota la diferencia en lo que recibe?
 
 ### Nivel 5. AI Native
 
@@ -87,6 +97,8 @@ Llegar a este nivel es un proceso de refundación. En una organización AI Nativ
 Es un punto de escala importante, porque implica un cambio estructural. Una empresa llega a él de dos maneras: naciendo así o refundándose desde los niveles anteriores. Sumar más funciones de IA a lo que ya existe mantiene a la empresa en el nivel 4.
 
 **Cómo se ve:** la empresa no separa lo que hace por dentro de lo que ofrece por fuera, porque la IA está en las dos cosas desde el diseño. Si se quitara la IA, la empresa no podría operar de la misma forma.
+
+**Pregúntate:** ¿podrías seguir operando si mañana apagaras la IA? ¿Tus procesos se pensaron con IA desde el inicio?
 
 ## Adopción consciente e inconsciente: qué se pierde y qué se gana
 
