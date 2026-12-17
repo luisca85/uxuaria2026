@@ -9,8 +9,7 @@ interface Props {
 
 const { post, variant = 'grid' } = Astro.props;
 const { title, excerpt, description, category, pubDate, cover, cardImage } = post.data;
-// The featured card shows the full cover; the smaller cards use the card crop when there is one
-const img = variant === 'featured' ? cover : (cardImage ?? cover);
+const img = cardImage ?? cover;
 const date = cardDate(pubDate);
 const Heading = variant === 'related' ? 'h3' : 'h2';
 ---
