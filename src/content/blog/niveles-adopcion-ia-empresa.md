@@ -15,7 +15,7 @@ cover:
 cardImage:
   src: "/images/blog/niveles-adopcion-ia-empresa/card.jpg"
   width: 1200
-  height: 760
+  height: 800
   alt: "Cinco bloques en escalera numerados del 1 al 5, agrupados en cómo trabaja y qué entrega la empresa"
 ogImage: "/images/blog/niveles-adopcion-ia-empresa/og.jpg"
 featured: true
