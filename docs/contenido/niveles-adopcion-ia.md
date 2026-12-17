@@ -38,7 +38,7 @@ El artículo completo, con la tabla de autodiagnóstico: https://uxuaria.com/blo
 **Lista:** Lista Marketing (id 6)
 **Remitente:** Luis Carlos Romero - Uxuaria
 **Asunto:** Tu empresa ya adoptó IA. ¿Sabes en qué nivel?
-**Preheader:** Cinco niveles, una pregunta para cada uno.
+**Preheader:** Cinco niveles y la pregunta que te ayuda a reconocer cada uno.
 
 ---
 
@@ -50,27 +50,30 @@ Si tu respuesta es "nada", ten cuidado: puede haber cosas que no estás viendo. 
 
 Pasa porque la adopción de IA avanza aunque nadie la decida. Como diseñador, trabajo con empresas que están en distintos momentos de ese camino, y con el tiempo empecé a ordenarlo en cinco niveles, del uso más individual al más profundo:
 
-1. Adopción espontánea. ¿Qué me sirve a mí?
+1. Adopción espontánea.
 Cada persona usa IA por su cuenta, a veces sin que nadie lo sepa, y otras no la usan.
+Pregúntate: ¿sabes si alguien de tu equipo usa ChatGPT, Gemini o Claude? ¿Para qué? ¿Con su propia cuenta?
 
-2. Adopción por equipos. ¿Qué le sirve a mi equipo?
+2. Adopción por equipos.
 Un equipo arma su propia forma de trabajar con IA. El resto de la empresa no la conoce.
+Pregúntate: ¿hay algún equipo que ya armó su propia forma de trabajar con IA? ¿Los demás equipos lo saben? ¿Alguien lo documentó?
 
-3. Política interna. ¿Qué le sirve a la empresa?
+3. Política interna.
 La IA se vuelve oficial: herramientas aprobadas, capacitaciones y procesos automatizados.
+Pregúntate: ¿has definido reglas de uso para la IA? ¿Das capacitaciones? ¿Pagas una herramienta de IA para todo tu equipo, o cada persona usa su propia suscripción?
 
-4. IA hacia afuera. ¿Qué cambia en lo que recibe el cliente?
+4. IA hacia afuera.
 La IA pasa a ser parte del servicio, y el cliente lo nota.
+Pregúntate: ¿lanzaste algún servicio o producto nuevo gracias a la IA? ¿Tu cliente nota la diferencia en lo que recibe?
 
-5. AI Native. ¿Qué empresa somos si asumimos la IA?
+5. AI Native.
 Procesos y servicio están pensados con IA desde el origen. Sin ella, la empresa no podría operar igual.
+Pregúntate: ¿podrías seguir operando si mañana apagaras la IA? ¿Tus procesos se pensaron con IA desde el inicio?
 
 Hasta el nivel 3, la IA cambia cómo trabaja la empresa. Desde el nivel 4, cambia lo que entrega.
 
-Algunas preguntas para pensar antes de leer:
+Y dos preguntas más antes de leer:
 
-- ¿Sabes quién usa IA en tu empresa y para qué?
-- ¿Lo que armó un equipo lo conocen los demás?
 - ¿Todas tus áreas están en el mismo nivel?
 - Lo que tu gente aprende con la IA, ¿se queda en la empresa o se va con ellos?
 
