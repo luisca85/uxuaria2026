@@ -12,6 +12,11 @@ cover:
   width: 1280
   height: 720
   alt: "Los cinco niveles de adopción de IA en una empresa, de la adopción espontánea a AI Native"
+cardImage:
+  src: "/images/blog/niveles-adopcion-ia-empresa/card.jpg"
+  width: 1200
+  height: 760
+  alt: "Cinco bloques en escalera numerados del 1 al 5, agrupados en cómo trabaja y qué entrega la empresa"
 ogImage: "/images/blog/niveles-adopcion-ia-empresa/og.jpg"
 featured: true
 type: guide
