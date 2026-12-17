@@ -26,6 +26,7 @@
   --home-size-row: 40px;
   --home-size-statement: 56px;
   --home-size-contact: 40px;
+  --home-size-guide: 20px;
 }
 
 .home {
@@ -342,6 +343,18 @@ a.home-hero__diagnosis:hover { text-decoration: underline; }
 .service-row__link::after { content: ''; position: absolute; inset: 0; }
 .service-row:has(.service-row__link:focus-visible) { outline: 2px solid var(--ux-color-ink); outline-offset: -4px; }
 
+/* Link to the blog guide for visitors comparing consultancies */
+.home-services__guide {
+  margin-top: 32px;
+  padding: 0 16px;
+  color: var(--ux-color-text);
+  font-size: var(--home-size-guide);
+  line-height: 1.4;
+  text-align: center;
+}
+.home-services__guide-link { color: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+.home-services__guide-link:hover { text-decoration-thickness: 2px; }
+
 /* ===== TESTIMONIALS ===== */
 .home-testimonials {
   margin-top: 80px;
@@ -540,6 +553,7 @@ a.home-hero__diagnosis:hover { text-decoration: underline; }
     --home-track-card: calc(-1.5 * var(--home-u));
     --home-size-section: calc(32 * var(--home-u));
     --home-size-row: calc(24 * var(--home-u));
+    --home-size-guide: 16px;
     --home-size-statement: calc(34 * var(--home-u));
     --home-size-contact: calc(28 * var(--home-u));
   }

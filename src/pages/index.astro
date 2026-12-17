@@ -126,7 +126,9 @@ const testimonials = [
 
       <section class="home-hero">
         <ShapeRow />
-        <h1 class="home-hero__title" aria-label="Consultora de diseño UX para empresas de LATAM"><span class="home-hero__scramble" aria-hidden="true">Consultora de diseño UX para empresas de LATAM</span></h1>
+        {/* The real text stays in the DOM for search engines and screen readers; only the
+            aria-hidden copy scrambles, so a snapshot taken mid-animation still reads the title */}
+        <h1 class="home-hero__title"><span class="visually-hidden">Consultora de diseño UX para empresas de LATAM</span><span class="home-hero__scramble" aria-hidden="true" data-nosnippet>Consultora de diseño UX para empresas de LATAM</span></h1>
         <p class="home-hero__lead">Dirigimos a tu usuario hacia donde crece tu negocio. Usamos IA con criterio humano para detectar qué frena el producto de startups y empresas de fintech y SaaS, y rediseñarlo para escalar.</p>
         <div class="home-hero__actions" data-reveal style="--reveal-delay:240ms">
           <a href={BOOKING_URL} target="_blank" rel="noopener" class="pill-button home-hero__call" data-track="cta_hero_call">Agenda una llamada de 15 minutos</a>
@@ -224,6 +226,7 @@ const testimonials = [
           </li>
         ))}
       </ul>
+      <p class="home-services__guide" data-reveal>¿Estás comparando consultoras? <a href="/blog/como-elegir-consultora-diseno-ux-confiable" class="home-services__guide-link" data-track="home_blog_consultora">Lee cómo elegir una consultora de diseño UX confiable →</a></p>
     </section>
 
     <section class="home-testimonials">
