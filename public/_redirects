@@ -30,3 +30,7 @@
 # Disney Telecom queda fuera del portafolio por ahora
 /portafolio/disney-telecom /portafolio/ 301
 /portafolio/disney-telecom.html /portafolio/ 301
+
+# El caso de Monge Pay pasó a ser el de DEOPER, cliente directo del proyecto (2026-12-17)
+/portafolio/monge-pay /portafolio/deoper 301
+/portafolio/monge-pay.html /portafolio/deoper 301

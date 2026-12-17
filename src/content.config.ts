@@ -92,6 +92,8 @@ const portfolio = defineCollection({
       year: z.string(),
       // Studio or company the project was done with, and credits
       partner: z.string().optional(),
+      // Product or project the work was a collaboration on, mentioned in passing
+      collaboration: z.string().optional(),
     }).optional(),
     mainImage: figure.extend({ label: z.string() }).optional(),
     objectives: z.array(z.object({ title: z.string(), description: z.string() })).default([]),

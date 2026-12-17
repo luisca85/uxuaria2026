@@ -183,7 +183,6 @@ a.home-hero__diagnosis:hover { text-decoration: underline; }
   opacity: .8;
 }
 
-.metric-card__logo--monge-pay { width: 153.9px; }
 .metric-card__logo--greenify { width: 104.8px; mix-blend-mode: difference; }
 
 /* ===== PROCESS ===== */
@@ -281,7 +280,7 @@ a.home-hero__diagnosis:hover { text-decoration: underline; }
 .home-clients {
   position: relative;
   display: grid;
-  grid-template-columns: repeat(3, 267.25fr) 325fr;
+  grid-template-columns: repeat(2, 267.25fr) 325fr;
   gap: 20px;
   max-width: calc(1186.75px + 32px);
   margin: 0 auto;
@@ -300,7 +299,6 @@ a.home-hero__diagnosis:hover { text-decoration: underline; }
 }
 
 .client-card__logo { height: auto; object-fit: contain; }
-.client-card__logo--monge-pay { opacity: .8; }
 .client-card__logo--striano { mix-blend-mode: difference; }
 .client-card__logo--greenify { mix-blend-mode: difference; opacity: .8; }
 .client-card__logo--points-of-you { mix-blend-mode: difference; }
@@ -521,7 +519,7 @@ a.home-hero__diagnosis:hover { text-decoration: underline; }
   .service-row { line-height: 1.2; }
   .home-testimonials { margin-top: 72px; }
   .home-testimonials__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .home-clients { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .home-clients { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
 /* ===== MOBILE =====
@@ -614,7 +612,6 @@ a.home-hero__diagnosis:hover { text-decoration: underline; }
 
   .metric-card__description { font-size: calc(16 * var(--home-u)); }
   .metric-card__logo { height: calc(30 * var(--home-u)); }
-  .metric-card__logo--monge-pay { width: calc(153.9 * var(--home-u)); }
   .metric-card__logo--greenify { width: calc(104.8 * var(--home-u)); }
   .metric-card .arrow-link { gap: calc(8 * var(--home-u)); font-size: calc(16 * var(--home-u)); line-height: calc(28.8 * var(--home-u)); }
   .metric-card .arrow-link img { width: calc(24 * var(--home-u)); height: calc(24 * var(--home-u)); }
@@ -676,7 +673,8 @@ a.home-hero__diagnosis:hover { text-decoration: underline; }
     border-radius: calc(7.8 * var(--home-u));
   }
 
-  .client-card__logo--monge-pay { width: calc(141.2 * var(--home-u)); }
+  /* Three logos on two columns: the last one takes the full row */
+  .client-card:last-child { grid-column: 1 / -1; }
   .client-card__logo--striano { width: calc(86.4 * var(--home-u)); }
   .client-card__logo--greenify { width: calc(99.6 * var(--home-u)); }
   .client-card__logo--points-of-you { width: calc(136.5 * var(--home-u)); }

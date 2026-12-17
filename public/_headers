@@ -1,17 +1,11 @@
 # Cloudflare Pages headers
 # https://developers.cloudflare.com/pages/configuration/headers/
 
-# Monge Pay: visible en el sitio, fuera de buscadores (la página también tiene meta robots noindex)
-/portafolio/monge-pay*
+# Caso DEOPER (colaboración en Monge Pay): visible en el sitio, fuera de buscadores (la página también tiene meta robots noindex)
+/portafolio/deoper*
   X-Robots-Tag: noindex
 
-/images/portfolio/mongepay/*
-  X-Robots-Tag: noindex
-
-/images/home/logo-monge-pay.png
-  X-Robots-Tag: noindex
-
-/images/logos/mongepay.png
+/images/portfolio/deoper/*
   X-Robots-Tag: noindex
 
 # Landing de Mutis UX (spec 09-mutisux)

@@ -38,8 +38,8 @@ export default defineConfig({
   integrations: [
     sitemap({
       // Static pages copied from production into public/ (Mutis UX landing and privacy)
-      // Monge Pay stays on the site but out of search engines (its page is noindex)
-      filter: (page) => !page.startsWith('https://uxuaria.com/portafolio/monge-pay'),
+      // The DEOPER case stays on the site but out of search engines (its page is noindex)
+      filter: (page) => !page.startsWith('https://uxuaria.com/portafolio/deoper'),
       customPages: ['https://uxuaria.com/mutisux/', 'https://uxuaria.com/mutisux/privacidad'],
       // Folder pages (contacto/, servicios/…/) keep their trailing slash, as their canonical and today's sitemap
       serialize(item) {

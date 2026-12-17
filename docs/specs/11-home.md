@@ -37,9 +37,9 @@ Métrica de éxito: **A CONFIRMAR** (hoy se miden clicks con `data-track` y `gen
 |---|---|---|
 | 1 | Header | Wordmark · AI MVP Rescue · Proyectos · Blog · Contacto · botón "Empecemos ahora" · ES (EN oculto por ahora) |
 | 2 | Hero | Fila de iconos, H1, lead, botón "Agenda una llamada de 15 minutos", "o obtén un diagnóstico UX gratis" |
-| 3 | Métricas | 3 cards: +150K (Monge Pay, "Leer la historia"), +15 años ("Sobre nosotros"), +40 (Greenify, "Leer la historia") |
+| 3 | Métricas | 3 cards: +150K (DEOPER, sin logo, "Leer la historia"), +15 años ("Sobre nosotros"), +40 (Greenify, "Leer la historia") |
 | 4 | Proceso | 3 bloques, cada uno con paso y contexto: "Vamos al hueso…", "Solucionamos el problema…" y "No nos quedamos en entregarte solo un Figma" |
-| 5 | Clientes | Monge Pay, Striano, Greenify, Points of You |
+| 5 | Clientes | Striano, Greenify, Points of You (Monge Pay retirado el 2026-12-17) |
 | 6 | Servicios | Fila de iconos, título y 4 filas con flecha |
 | 7 | Testimonios | Fila de iconos, "Founders que han apostado con nosotros" y 4 cards |
 | 8 | Bloque oscuro | "Tu problema de crecimiento es un problema de diseño.", símbolos, "Conversemos y averiguemos…", link a la agenda, email y embed de Cal.com |
@@ -123,7 +123,7 @@ Una línea doble continua baja desde el hero y atraviesa las métricas y el proc
 | Proyectos | `/portafolio` (spec 13) |
 | "Empecemos ahora" | **A CONFIRMAR** |
 | ES | Sin link. EN y "Español / English" quedan ocultos hasta traducir el sitio; `/en/*` sigue redirigiendo a `/` con 301 |
-| "Leer la historia" (Monge Pay, Greenify) | `/portafolio/monge-pay`, `/portafolio/greenify` |
+| "Leer la historia" (DEOPER, Greenify) | `/portafolio/deoper`, `/portafolio/greenify` |
 | "Sobre nosotros" | **A CONFIRMAR**. El frame no tiene sección "Sobre mí" |
 | "Clic para descubrir" (solo desktop) | **A CONFIRMAR** |
 | "Más de nuestro diagnóstico UX" | **A CONFIRMAR** |
