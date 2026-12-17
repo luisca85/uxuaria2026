@@ -46,9 +46,9 @@ Hola,
 
 Una pregunta rápida: si mañana apagaras la IA en tu empresa, ¿qué dejaría de funcionar?
 
-Si la respuesta es "nada, pero algunas personas trabajarían más lento", tu empresa está en uno de los primeros niveles de adopción. Si la respuesta es "el servicio cambiaría", ya está más arriba.
+Si tu respuesta es "nada", ten cuidado: puede haber cosas que no estás viendo. Es probable que alguien de tu equipo ya use IA para resolver parte de su trabajo. Si la apagaras, sus tiempos de entrega podrían verse afectados, o podría costarle rehacer un proceso que ya armó con IA y que tú no conoces.
 
-Como diseñador, trabajo con empresas que están en distintos momentos de ese camino. Con el tiempo empecé a ordenarlo en cinco niveles:
+Pasa porque la adopción de IA avanza aunque nadie la decida. Como diseñador, trabajo con empresas que están en distintos momentos de ese camino, y con el tiempo empecé a ordenarlo en cinco niveles, del uso más individual al más profundo:
 
 1. Adopción espontánea. ¿Qué me sirve a mí?
 Cada persona usa IA por su cuenta, a veces sin que nadie lo sepa, y otras no la usan.
