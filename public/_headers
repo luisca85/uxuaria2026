@@ -1,6 +1,19 @@
 # Cloudflare Pages headers
 # https://developers.cloudflare.com/pages/configuration/headers/
 
+# Monge Pay: visible en el sitio, fuera de buscadores (la página también tiene meta robots noindex)
+/portafolio/monge-pay*
+  X-Robots-Tag: noindex
+
+/images/portfolio/mongepay/*
+  X-Robots-Tag: noindex
+
+/images/home/logo-monge-pay.png
+  X-Robots-Tag: noindex
+
+/images/logos/mongepay.png
+  X-Robots-Tag: noindex
+
 # Landing de Mutis UX (spec 09-mutisux)
 # Las imágenes no llevan hash en el nombre: si se reemplaza una, conviene
 # cambiarle el nombre o esperar a que venza la caché (30 días).

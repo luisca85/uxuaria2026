@@ -2,6 +2,8 @@
 title: "De cero a +150K usuarios: diseñamos la plataforma fintech más grande de Costa Rica"
 client: "Monge Pay"
 order: 1
+# Fuera de buscadores, sigue visible en el sitio (pedido del cliente, 2026-12-17)
+noindex: true
 seoTitle: "Monge Pay: Diseño UX de plataforma fintech con +150K usuarios | Uxuaria"
 description: "Diseñamos la plataforma de pagos digitales más grande de Costa Rica desde cero: +150K usuarios activos, +300% de crecimiento en 2025 y más de 700 comercios adheridos. Caso de estudio UX fintech."
 ogDescription: "Diseñamos la plataforma de pagos digitales más grande de Costa Rica: +150K usuarios activos y +300% de crecimiento en 2025."

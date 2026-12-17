@@ -24,7 +24,7 @@ interface Props {
 }
 
 const { project, related } = Astro.props;
-const { title, client, seoTitle, description, ogTitle, ogDescription, schema, pubDate, keywords, meta, evidence, results, resultNotes, facts, mainImage, objectives, process } = project.data;
+const { noindex, title, client, seoTitle, description, ogTitle, ogDescription, schema, pubDate, keywords, meta, evidence, results, resultNotes, facts, mainImage, objectives, process } = project.data;
 const { Content } = await render(project);
 
 const person = { '@type': 'Person', '@id': 'https://uxuaria.com/#luis', name: 'Luis Carlos Romero León' };
@@ -64,10 +64,11 @@ const tallVisual = mainImage!.height > mainImage!.width;
   ogTitle={ogTitle}
   ogDescription={ogDescription}
   legacyStyles={false}
+  noindex={noindex}
 >
   <Fragment slot="head">
     <link rel="stylesheet" href="/portfolio.css?v=20261116t" />
-    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+    {!noindex && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
   </Fragment>
 
   <div class="page-shell">
@@ -206,7 +207,7 @@ const tallVisual = mainImage!.height > mainImage!.width;
                   <div class="related-card__image">
                     <img src={other.data.card.image.src} width={other.data.card.image.width} height={other.data.card.image.height} alt={other.data.card.image.alt} loading="lazy" />
                   </div>
-                  <div class="related-card__content">
+                  <div class="related-card__content" data-nosnippet={other.data.noindex || undefined}>
                     <p class="related-card__meta">{other.data.meta}</p>
                     <h3 class="related-card__name">{other.data.client}</h3>
                     <p class="related-card__summary">{other.data.card.summary}</p>

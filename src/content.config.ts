@@ -59,6 +59,8 @@ const portfolio = defineCollection({
     // Card destination when the project has no case page here
     externalUrl: z.string().optional(),
     draft: z.boolean().default(false),
+    // Kept on the site but out of search engines: noindex, no sitemap, no JSON-LD, nosnippet on cards
+    noindex: z.boolean().default(false),
     // Case page: all required unless caseStudy is false
     caseStudy: z.boolean().default(true),
     seoTitle: z.string().optional(),
