@@ -8,25 +8,25 @@ Estado: borrador para aprobar (2026-12-17).
 
 ## 1. Post de LinkedIn
 
-Si mañana apagaras la IA en tu empresa, ¿qué dejaría de funcionar?
+Si mañana apagaras la IA en tu organización, ¿qué dejaría de funcionar?
 
-Como diseñador, veo empresas en momentos muy distintos de ese camino. Con el tiempo empecé a ordenarlos en cinco niveles de adopción:
+Como diseñador, veo organizaciones en momentos muy distintos de ese camino. Con el tiempo empecé a ordenarlas en cinco niveles de adopción:
 
-Nivel 1. Espontánea: cada persona usa IA por su cuenta, con su propia suscripción, para resolver tareas puntuales. La empresa no sabe bien quién la usa ni para qué.
+Nivel 1. Espontánea: cada persona usa IA por su cuenta, con su propia suscripción, para resolver tareas puntuales. La organización no sabe bien quién la usa ni para qué.
 
-Nivel 2. Por equipos: un equipo arma su propia forma de trabajar con IA, con prompts, flujos o herramientas compartidas. Funciona, pero el resto de la empresa no lo conoce y nadie lo documenta.
+Nivel 2. Por equipos: un equipo arma su propia forma de trabajar con IA, con prompts, flujos o herramientas compartidas. Funciona, pero el resto de la organización no lo conoce y nadie lo documenta.
 
-Nivel 3. Política interna: la IA se vuelve oficial. Hay reglas de uso, capacitaciones y una herramienta que la empresa paga para todo el equipo.
+Nivel 3. Política interna: la IA se vuelve oficial. Hay reglas de uso, capacitaciones y una herramienta que la organización paga para todo el equipo.
 
-Nivel 4. Hacia afuera: la IA deja de ser solo interna y cambia lo que la empresa entrega. Aparecen servicios o productos nuevos, y el cliente nota la diferencia.
+Nivel 4. Hacia afuera: la IA deja de ser solo interna y cambia lo que la organización entrega. Aparecen servicios o productos nuevos, y el cliente nota la diferencia.
 
-Nivel 5. AI Native: los procesos se diseñaron con IA desde el inicio. Si la apagaras, la empresa no podría operar igual.
+Nivel 5. AI Native: los procesos se diseñaron con IA desde el inicio. Si la apagaras, la organización no podría operar igual.
 
 Casi nunca hay una sola respuesta: cada área puede estar en un nivel distinto.
 
 En el artículo cuento cómo reconocer cada uno. Link en los comentarios.
 
-¿En qué nivel está tu empresa?
+¿En qué nivel está tu organización?
 
 #InteligenciaArtificial #TransformaciónDigital #UX #AIAdoption
 
