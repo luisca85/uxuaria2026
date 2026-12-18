@@ -10,13 +10,13 @@ Estado: borrador para aprobar (2026-12-17).
 
 Si mañana apagaras la IA en tu empresa, ¿qué dejaría de funcionar?
 
-Como diseñador, veo empresas en momentos muy distintos de ese camino. Los ordeno en cinco niveles:
+Como diseñador, veo empresas en momentos muy distintos de ese camino. Con el tiempo empecé a ordenarlos en cinco niveles de adopción:
 
-1. Espontánea: cada persona usa IA por su cuenta.
-2. Por equipos: un equipo arma su forma de usarla y el resto no la conoce.
-3. Política interna: la IA se vuelve oficial, con herramientas y capacitaciones.
-4. Hacia afuera: la IA cambia el servicio y el cliente lo nota.
-5. AI Native: sin IA, la empresa no podría operar igual.
+Nivel 1. Espontánea: cada persona usa IA por su cuenta.
+Nivel 2. Por equipos: un equipo arma su forma de usarla y el resto no la conoce.
+Nivel 3. Política interna: la IA se vuelve oficial, con herramientas y capacitaciones.
+Nivel 4. Hacia afuera: la IA cambia el servicio y el cliente lo nota.
+Nivel 5. AI Native: sin IA, la empresa no podría operar igual.
 
 Casi nunca hay una sola respuesta: cada área puede estar en un nivel distinto.
 
