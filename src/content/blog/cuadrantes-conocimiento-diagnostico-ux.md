@@ -1,16 +1,16 @@
 ---
-title: "Diagnóstico UX: los cuatro cuadrantes del conocimiento para saber qué investigar"
+title: "Auditoría UX: los cuatro cuadrantes del conocimiento para saber qué investigar"
 subtitle: "Ubica qué sabes y qué no sabes de tu producto para saber hacia dónde preguntar"
-seoTitle: "Diagnóstico UX: 4 cuadrantes para saber qué investigar"
+seoTitle: "Auditoría UX: 4 cuadrantes para saber qué investigar"
 description: "Antes de una evaluación UX, define qué necesitas saber. En tiempos de IA, los cuatro cuadrantes te ayudan a elegir el research UX y dónde invertir."
-category: "UX · DIAGNÓSTICO"
+category: "UX · AUDITORÍA"
 pubDate: 2026-11-27
 readingTime: 7
 cover:
   src: "/images/blog/cuadrantes-conocimiento-ux/og.png"
   width: 1200
   height: 630
-  alt: "Los cuatro cuadrantes del conocimiento en UX para un diagnóstico UX"
+  alt: "Los cuatro cuadrantes del conocimiento en UX para una auditoría UX"
 ogImage: "/images/blog/cuadrantes-conocimiento-ux/og.png"
 showCover: false
 draft: false
@@ -20,7 +20,7 @@ Si estás construyendo una app con IA, o una herramienta para tu empresa, seguro
 
 Con la IA es fácil conseguir respuestas. Lo difícil es saber qué preguntar. Muchas veces la pregunta que te haces vale más que cualquier respuesta que te pueda dar una IA.
 
-Con un diagnóstico UX pasa lo mismo: empieza antes de abrir la app. Primero hay que saber qué pregunta quieres responder, porque de esa pregunta depende qué tipo de evaluación UX o de research UX te conviene hacer. Si la pregunta es difusa, la revisión también lo será: terminas con una lista larga de observaciones y sin saber por dónde empezar.
+Con una auditoría UX pasa lo mismo: empieza antes de abrir la app. Primero hay que saber qué pregunta quieres responder, porque de esa pregunta depende qué tipo de evaluación UX o de research UX te conviene hacer. Si la pregunta es difusa, la revisión también lo será: terminas con una lista larga de observaciones y sin saber por dónde empezar.
 
 Para ordenar esa pregunta usamos en Uxuaria los cuatro cuadrantes del conocimiento en UX. Es una herramienta simple: separa lo que ya sabes de lo que todavía no sabes, y a cada cuadrante le corresponde una forma distinta de actuar.
 
@@ -36,7 +36,7 @@ Por eso, en cada cuadrante te dejamos un prompt de ejemplo. Todos parten de una 
 
 ## De dónde vienen los cuadrantes
 
-La distinción entre lo conocido y lo desconocido la popularizó Donald Rumsfeld en 2002. Existen versiones aplicadas a diseño y a requisitos de producto, como el [Knowns and Unknowns Framework del UX Strategy Kit de Merck](https://strategykit.liquid.emd.design/methods/knowns-and-unknowns-framework/). La Ventana de Johari (Luft e Ingham, 1955) es un antecedente parecido, aunque cruza lo que sabe una persona de sí misma con lo que saben los demás. La adaptación a diagnóstico UX es nuestra.
+La distinción entre lo conocido y lo desconocido la popularizó Donald Rumsfeld en 2002. Existen versiones aplicadas a diseño y a requisitos de producto, como el [Knowns and Unknowns Framework del UX Strategy Kit de Merck](https://strategykit.liquid.emd.design/methods/knowns-and-unknowns-framework/). La Ventana de Johari (Luft e Ingham, 1955) es un antecedente parecido, aunque cruza lo que sabe una persona de sí misma con lo que saben los demás. La adaptación a la auditoría UX es nuestra.
 
 <figure class="article-figure"><img class="article-figure__img" src="/images/blog/auditoria-ux/cuadrantes-conocimiento-ux.svg" width="800" height="620" alt="Cuatro cuadrantes del conocimiento en UX: lo que sabemos que sabemos, lo que sabemos que desconocemos, lo que desconocemos que sabemos y lo que no sabemos que desconocemos, cada uno con su definición y un ejemplo" loading="lazy"></figure>
 
@@ -126,7 +126,7 @@ Son los puntos ciegos totales: comportamientos ocultos, usos inesperados, barrer
 
 Cuando sepas en qué cuadrante está tu duda, define el flujo a revisar (por ejemplo, el registro de un cliente nuevo), su objetivo y el tipo de usuario. Con eso ya puedes elegir el método: una evaluación con expertos, un test con usuarios o una revisión de accesibilidad. En la guía explicamos [los tres métodos del triángulo técnico](/blog/guia-diagnostico-ux-app-lista-usuarios-reales#el-tri%C3%A1ngulo-t%C3%A9cnico-tres-m%C3%A9todos-que-se-complementan) y cuándo conviene cada uno, y hay [checklists para revisar tu app antes de probarla con usuarios reales](/blog/guia-diagnostico-ux-app-lista-usuarios-reales#checklist-errores-comunes-antes-de-probar-con-usuarios-reales).
 
-<aside class="article-callout" aria-label="Diagnóstico UX gratis"><span class="badge">Diagnóstico UX gratis</span><p class="article-callout__title">¿No sabes en qué cuadrante está tu problema?</p><p class="article-callout__text">Revisamos tu app o web y te decimos qué investigar y qué corregir primero. Sin costo y sin compromiso.</p><a class="article-callout__link" href="/diagnostico/?cta=blog_cuadrantes_callout" data-track="blog_cuadrantes_callout_diagnostico">Pide tu diagnóstico UX gratis <img src="/images/home/arrow-up-right.svg" width="20" height="20" alt=""></a><p class="article-callout__text">¿Lo quieres hacer tú con tu equipo? <a href="/mutisux/" data-track="blog_cuadrantes_callout_mutisux">Haz tu evaluación heurística con Mutis UX</a>.</p></aside>
+<aside class="article-callout" aria-label="Auditoría UX gratis"><span class="badge">Auditoría UX gratis</span><p class="article-callout__title">¿No sabes en qué cuadrante está tu problema?</p><p class="article-callout__text">Revisamos tu app o web y te decimos qué investigar y qué corregir primero. Sin costo y sin compromiso.</p><a class="article-callout__link" href="/diagnostico/?cta=blog_cuadrantes_callout" data-track="blog_cuadrantes_callout_diagnostico">Pide tu auditoría UX gratis <img src="/images/home/arrow-up-right.svg" width="20" height="20" alt=""></a><p class="article-callout__text">¿Lo quieres hacer tú con tu equipo? <a href="/mutisux/" data-track="blog_cuadrantes_callout_mutisux">Haz tu evaluación heurística con Mutis UX</a>.</p></aside>
 
 ### Fuentes
 

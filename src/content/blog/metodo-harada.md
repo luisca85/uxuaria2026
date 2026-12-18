@@ -58,7 +58,7 @@ Llevado a tu trabajo, la idea es simple. Tu meta depende del oficio y también d
 Con los productos digitales pasa lo mismo: casi nunca fallan por un solo motivo técnico. Fallan por los pilares que nadie anotó. Vamos a volver a esto más abajo.
 
 
-<aside class="article-callout" aria-label="Diagnóstico UX"><span class="badge">Diagnóstico UX</span><p class="article-callout__title">¿Qué pilar le falta a tu producto?</p><p class="article-callout__text">Un diagnóstico UX te muestra qué está frenando a tus usuarios. Es gratis y sin compromiso.</p><a class="article-callout__link" href="/diagnostico/?cta=blog_harada_callout" data-track="blog_harada_callout_diagnostico">Pide tu diagnóstico UX gratis <img src="/images/home/arrow-up-right.svg" width="20" height="20" alt=""></a></aside>
+<aside class="article-callout" aria-label="Auditoría UX"><span class="badge">Auditoría UX</span><p class="article-callout__title">¿Qué pilar le falta a tu producto?</p><p class="article-callout__text">Una auditoría UX te muestra qué está frenando a tus usuarios. Es gratis y sin compromiso.</p><a class="article-callout__link" href="/diagnostico/?cta=blog_harada_callout" data-track="blog_harada_callout_diagnostico">Pide tu auditoría UX gratis <img src="/images/home/arrow-up-right.svg" width="20" height="20" alt=""></a></aside>
 
 ## Cómo funciona el método Harada, paso a paso
 
@@ -165,7 +165,7 @@ Ahora la vuelta de tuerca. Cambia el libro ilustrado por una app, un SaaS o una 
 
 Es tentador llenar los pilares de funciones nuevas. Pero, igual que en el tablero de Ohtani, lo que decide el resultado suele estar en los pilares menos obvios:
 
-1.  **Un problema real validado.** Saber por qué la gente entra y por qué se va. Acción: hablar con cinco usuarios por mes. Si no sabes por dónde empezar, un [diagnóstico UX](/servicios/investigacion/) te muestra qué está frenando a tus usuarios.
+1.  **Un problema real validado.** Saber por qué la gente entra y por qué se va. Acción: hablar con cinco usuarios por mes. Si no sabes por dónde empezar, una [auditoría UX](/servicios/investigacion/) te muestra qué está frenando a tus usuarios.
 2.  **Un onboarding que se entiende.** Que el primer uso no sea el último. Acción: medir en qué paso abandonan los usuarios nuevos.
 3.  **Una interfaz coherente.** Que cada pantalla nueva no rompa la anterior. Acción: documentar componentes y reglas en un [design system AI ready](/servicios/design-systems-ia/).
 4.  **Prototipos que se prueban antes de desarrollarse.** Acción: probar cada función nueva con usuarios reales antes de programarla. Es la base del [diseño de experiencia AI Native](/servicios/diseno-ai-native/).
@@ -176,7 +176,7 @@ Es tentador llenar los pilares de funciones nuevas. Pero, igual que en el tabler
 
 Si al completar este tablero descubres que los pilares 1 a 5 están vacíos, ahí empieza el trabajo que hacemos en [Uxuaria](/servicios/): encontrar qué frena a tus usuarios y diseñar lo que hace falta para que el producto crezca.
 
-<a href="/diagnostico/?cta=blog_harada" class="btn btn--primary" data-track="cta_blog_harada_diagnostico">Pide un diagnóstico UX gratis de tu producto</a>
+<a href="/diagnostico/?cta=blog_harada" class="btn btn--primary" data-track="cta_blog_harada_diagnostico">Pide una auditoría UX gratis de tu producto</a>
 
 ## Prueba SAKURA 64
 

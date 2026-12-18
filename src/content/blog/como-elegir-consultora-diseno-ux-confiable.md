@@ -169,6 +169,6 @@ Sí. Una evaluación inicial te permite conocer cómo trabaja una consultora ant
 
 ## Un primer paso con poco riesgo
 
-Si todavía no tienes claro cuál es el problema real, una evaluación inicial te permite conocer cómo trabaja una consultora antes de comprometer un proyecto completo. En Uxuaria ofrecemos un [diagnóstico UX gratuito](/servicios/investigacion/) para eso.
+Si todavía no tienes claro cuál es el problema real, una evaluación inicial te permite conocer cómo trabaja una consultora antes de comprometer un proyecto completo. En Uxuaria ofrecemos una [auditoría UX gratuita](/servicios/investigacion/) para eso.
 
 Somos una consultora de diseño UX/UI que trabaja con startups y empresas de fintech y SaaS de LATAM y países de habla hispana. Si quieres ver cómo trabajamos, revisa nuestros [servicios](/servicios/).

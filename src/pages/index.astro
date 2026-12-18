@@ -13,7 +13,7 @@ const DESIGN_SYSTEM_PAGE = serviceHref('design-system');
 
 // Copy is literal from Figma until approved: spec 11-home, "Contenido a aprobar"
 const services = [
-  { label: 'Research y diagnóstico UX de tu producto', href: DIAGNOSIS_PAGE },
+  { label: 'Research y auditoría UX de tu producto', href: DIAGNOSIS_PAGE },
   { label: 'Diseño de interfaz (UI) para atrapar a tus usuarios', href: DESIGN_SYSTEM_PAGE },
   { label: 'Product design para escalar y crecer tu MVP', href: AI_NATIVE_PAGE },
   { label: 'Rescatamos tu MVP hecho con IA', href: serviceHref('rescue') },
@@ -50,7 +50,7 @@ const testimonials = [
 ---
 <BaseLayout
   title="Consultora de diseño UX para empresas en LATAM | Uxuaria"
-  description="Consultora y agencia de diseño UX/UI para empresas y startups de fintech y SaaS en LATAM y países de habla hispana. Pide un diagnóstico UX gratis."
+  description="Consultora y agencia de diseño UX/UI para empresas y startups de fintech y SaaS en LATAM y países de habla hispana. Pide una auditoría UX gratis."
   ogDescription="Consultora y agencia de diseño de experiencia de usuario para empresas y startups de fintech y SaaS en LATAM y países de habla hispana. Más de 15 años diseñando productos."
   legacyStyles={false}
 >
@@ -133,7 +133,7 @@ const testimonials = [
         <div class="home-hero__actions" data-reveal style="--reveal-delay:240ms">
           <a href={BOOKING_URL} target="_blank" rel="noopener" class="pill-button home-hero__call" data-track="cta_hero_call">Agenda una llamada de 15 minutos</a>
           <a href={DIAGNOSIS_PAGE} class="home-hero__diagnosis" data-track="cta_hero_diagnostico">
-            o obtén un diagnóstico UX gratis
+            o obtén una auditoría UX gratis
             <img src="/images/home/chevron-forward.svg" width="24" height="24" alt="" />
           </a>
         </div>
@@ -175,7 +175,7 @@ const testimonials = [
           </article>
           <div class="process-context process-context--research">
             <p class="process-context__text" data-split>Invertiste tiempo en diseño, desarrollo, marketing y ves, y ya tienes tu producto (SaaS, web app, landing page) en el mercado, pero simplemente no sabes por qué aún no despega como quieres y, lo peor de todo, no estás seguro de por qué...</p>
-            <a href={DIAGNOSIS_PAGE} class="process-context__action" data-reveal data-track="cta_proceso_diagnostico">Más de nuestro diagnóstico UX</a>
+            <a href={DIAGNOSIS_PAGE} class="process-context__action" data-reveal data-track="cta_proceso_diagnostico">Más de nuestra auditoría UX</a>
           </div>
         </div>
         <div class="process-block process-block--design">

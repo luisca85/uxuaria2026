@@ -27,7 +27,7 @@ const cases = [
 
 const faqs = [
   ['¿Trabajan con empresas de mi país?', 'Sí. Trabajamos de forma remota con startups y empresas de Latinoamérica y de otros países de habla hispana. Nuestra base está en Buenos Aires.'],
-  ['¿Es realmente gratis el diagnóstico?', 'Sí. El diagnóstico y el reporte inicial no tienen costo y no te comprometen a contratar nada.'],
+  ['¿Es realmente gratis la auditoría UX?', 'Sí. La auditoría UX y el reporte inicial no tienen costo y no te comprometen a contratar nada.'],
   ['¿Cuánto cuesta el servicio completo?', 'Se cotiza con una propuesta según el alcance. Cuéntanos de tu producto y la armamos contigo.'],
   ['¿Tengo que tener el producto lanzado?', 'No. También trabajamos con MVP y con prototipos hechos con IA.'],
   ['¿Qué necesitan de mí para empezar?', 'La dirección de tu producto, una llamada de 30 minutos y un usuario de prueba si requiere inicio de sesión. Si tienes datos de uso, también ayudan.'],
@@ -63,7 +63,7 @@ const jsonLd = [
 ---
 <BaseLayout
   title="Consultoría y diseño UX/UI para empresas en LATAM | Uxuaria"
-  description="Diagnóstico UX, design systems AI ready, producto AI-native y rescate de MVP hecho con IA. Para empresas de LATAM y países de habla hispana."
+  description="Auditoría UX, design systems AI ready, producto AI-native y rescate de MVP hecho con IA. Para empresas de LATAM y países de habla hispana."
   legacyStyles={false}
 >
   <Fragment slot="head">
@@ -85,7 +85,7 @@ const jsonLd = [
         <div class="service-hero__actions">
           <a href={BOOKING_URL} target="_blank" rel="noopener" class="pill-button service-hero__cta" data-track="cta_servicios_hero">Agenda una llamada</a>
           <a href={diagnosisUrl('servicios_hero')} class="service-hero__link" data-track="cta_servicios_hero_diagnostico">
-            Pide tu diagnóstico UX gratuito
+            Pide tu auditoría UX gratuita
             <img src="/images/home/chevron-forward.svg" width="24" height="24" alt="" />
           </a>
         </div>
@@ -124,9 +124,9 @@ const jsonLd = [
     <section class="service-section page-container" aria-labelledby="empezar-title">
       <div class="service-head">
         <p class="service-head__eyebrow">Cómo empezar</p>
-        <h2 class="service-head__title" id="empezar-title">Empieza con un diagnóstico UX gratuito</h2>
+        <h2 class="service-head__title" id="empezar-title">Empieza con una auditoría UX gratuita</h2>
         <p class="service-head__text service-head__text--wide">Cuéntanos de tu producto respondiendo unas preguntas rápidas. Si tu proyecto califica, conversamos 30 minutos, recorremos tu flujo principal pantalla por pantalla y te entregamos un reporte inicial con los problemas ordenados por severidad. Es gratis y no te compromete a contratar nada.</p>
-        <ArrowLink label="Ver cómo funciona el diagnóstico" href={serviceHref('diagnostico')} align="start" track="servicios_como_empezar" />
+        <ArrowLink label="Ver cómo funciona la auditoría UX" href={serviceHref('diagnostico')} align="start" track="servicios_como_empezar" />
       </div>
     </section>
 
@@ -165,10 +165,10 @@ const jsonLd = [
 
     <ClosingCta
       title="Hablemos de tu producto."
-      text="Agenda una llamada o pide el diagnóstico UX gratuito, sin compromiso."
+      text="Agenda una llamada o pide la auditoría UX gratuita, sin compromiso."
       label="Agenda una llamada"
       track="cta_servicios_cierre"
-      secondaryLabel="Pide tu diagnóstico UX gratuito"
+      secondaryLabel="Pide tu auditoría UX gratuita"
       secondaryHref={diagnosisUrl('servicios_cierre')}
       secondaryTrack="cta_servicios_cierre_diagnostico"
     />

@@ -1,9 +1,9 @@
 ---
 title: "Guía completa para diagnosticar la experiencia de tus usuarios en tu app o web"
 subtitle: "¿Cómo saber si tu app está lista para ser usada por usuarios reales?"
-seoTitle: "Diagnóstico UX: ¿tu app está lista para usuarios reales?"
+seoTitle: "Auditoría UX: ¿tu app está lista para usuarios reales?"
 description: "Guía para revisar tu app o web antes de lanzarla si no eres diseñador: evaluación con expertos, test con usuarios y accesibilidad, con checklists."
-category: "UX · DIAGNÓSTICO"
+category: "UX · AUDITORÍA"
 pubDate: 2026-11-20
 readingTime: 17
 cover:
@@ -24,7 +24,7 @@ summary:
   - "Cómo priorizar los hallazgos y medir si la corrección funcionó."
 ---
 
-Esta guía te ayuda a responder una pregunta concreta: si tu app o tu web está lista para que la usen personas reales. Un diagnóstico UX te dice qué tan fácil de usar y qué tan accesible es tu producto, y con eso decides qué corregir primero. Aquí explico los tres métodos que uso en Uxuaria para hacerlo y cuándo conviene cada uno.
+Esta guía te ayuda a responder una pregunta concreta: si tu app o tu web está lista para que la usen personas reales. Una auditoría UX te dice qué tan fácil de usar y qué tan accesible es tu producto, y con eso decides qué corregir primero. Aquí explico los tres métodos que uso en Uxuaria para hacerlo y cuándo conviene cada uno.
 
 Está escrita para quien está construyendo su propio producto: puedes estar programando con ayuda de IA (vibecoding), desarrollando solo o con un equipo pequeño, o liderando un producto sin formación en diseño. Es una guía de uso cotidiano, para revisar tu app antes de lanzarla y cada vez que le agregas algo importante. Cada término se explica la primera vez que aparece y al final hay un glosario.
 
@@ -50,7 +50,7 @@ Una de las herramientas para observar la experiencia es el user journey (recorri
 
 ## Antes de auditar: la pregunta que quieres responder
 
-Antes de abrir la app conviene saber qué tipo de pregunta necesitas responder. Para eso uso los cuatro cuadrantes del conocimiento en UX. Su origen es la distinción entre lo conocido y lo desconocido que Donald Rumsfeld popularizó en 2002, y existen versiones aplicadas a diseño y a requisitos de producto, como el Knowns and Unknowns Framework del UX Strategy Kit de Merck. La Ventana de Johari (Luft e Ingham, 1955) es un antecedente parecido, aunque cruza lo que sabe una persona de sí misma con lo que saben los demás. La adaptación a diagnóstico UX es de Uxuaria.
+Antes de abrir la app conviene saber qué tipo de pregunta necesitas responder. Para eso uso los cuatro cuadrantes del conocimiento en UX. Su origen es la distinción entre lo conocido y lo desconocido que Donald Rumsfeld popularizó en 2002, y existen versiones aplicadas a diseño y a requisitos de producto, como el Knowns and Unknowns Framework del UX Strategy Kit de Merck. La Ventana de Johari (Luft e Ingham, 1955) es un antecedente parecido, aunque cruza lo que sabe una persona de sí misma con lo que saben los demás. La adaptación a la auditoría UX es de Uxuaria.
 
 <figure class="article-figure"><img class="article-figure__img" src="/images/blog/auditoria-ux/cuadrantes-conocimiento-ux.svg" width="800" height="620" alt="Cuatro cuadrantes del conocimiento en UX: lo que sabemos que sabemos, lo que sabemos que desconocemos, lo que desconocemos que sabemos y lo que no sabemos que desconocemos, cada uno con su definición y un ejemplo" loading="lazy"></figure>
 
@@ -280,7 +280,7 @@ Puedes hacer un primer test básico siguiendo los checklists de esta guía. Te v
 
 Si prefieres dejarlo en manos de expertos, [contáctanos](/servicios/investigacion/). Te hacemos un diagnóstico gratuito y te damos información sobre cuánto cuesta, cuánto tarda y cuándo conviene hacerlo en tu caso. Si quieres hacer tú mismo una evaluación heurística con tu equipo, puedes apoyarte en [Mutis UX](/mutisux/).
 
-<aside class="article-callout" aria-label="Diagnóstico UX gratis"><span class="badge">Diagnóstico UX gratis</span><p class="article-callout__title">¿Prefieres dejarlo en manos de expertos?</p><p class="article-callout__text">Revisamos tu app o web y te decimos qué corregir primero, cuánto cuesta y cuánto tarda. Sin costo y sin compromiso.</p><a class="article-callout__link" href="/diagnostico/?cta=blog_guia_diagnostico_callout" data-track="blog_guia_diagnostico_callout_diagnostico">Pide tu diagnóstico UX gratis <img src="/images/home/arrow-up-right.svg" width="20" height="20" alt=""></a><p class="article-callout__text">¿Lo quieres hacer tú con tu equipo? <a href="/mutisux/" data-track="blog_guia_diagnostico_callout_mutisux">Haz tu evaluación heurística con Mutis UX</a>.</p></aside>
+<aside class="article-callout" aria-label="Auditoría UX gratis"><span class="badge">Auditoría UX gratis</span><p class="article-callout__title">¿Prefieres dejarlo en manos de expertos?</p><p class="article-callout__text">Revisamos tu app o web y te decimos qué corregir primero, cuánto cuesta y cuánto tarda. Sin costo y sin compromiso.</p><a class="article-callout__link" href="/diagnostico/?cta=blog_guia_diagnostico_callout" data-track="blog_guia_diagnostico_callout_diagnostico">Pide tu auditoría UX gratis <img src="/images/home/arrow-up-right.svg" width="20" height="20" alt=""></a><p class="article-callout__text">¿Lo quieres hacer tú con tu equipo? <a href="/mutisux/" data-track="blog_guia_diagnostico_callout_mutisux">Haz tu evaluación heurística con Mutis UX</a>.</p></aside>
 
 ## Glosario de términos
 

@@ -13,9 +13,9 @@ export interface Service {
 export const SERVICES: Service[] = [
   {
     id: 'diagnostico',
-    name: 'Diagnóstico UX',
+    name: 'Auditoría UX',
     summary: 'Descubre qué está frenando a tus usuarios.',
-    link: 'Diagnóstico UX gratis para tu producto',
+    link: 'Auditoría UX gratis para tu producto',
     href: '/servicios/investigacion/',
   },
   {

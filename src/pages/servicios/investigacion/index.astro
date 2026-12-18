@@ -97,13 +97,13 @@ const received = [
 ];
 
 const faqs = [
-  ['¿Qué es un diagnóstico UX?', 'Es una revisión de tu producto para detectar qué problemas de experiencia frenan a tus usuarios y cuáles conviene resolver primero.'],
-  ['¿Es realmente gratis?', 'Sí. El diagnóstico y el reporte inicial no tienen costo y no te comprometen a contratar nada.'],
-  ['¿Tengo que contratarlos después?', 'No. El diagnóstico no te compromete a nada y el reporte es tuyo.'],
+  ['¿Qué es una auditoría UX?', 'Es una revisión de tu producto para detectar qué problemas de experiencia frenan a tus usuarios y cuáles conviene resolver primero.'],
+  ['¿Es realmente gratis?', 'Sí. La auditoría UX y el reporte inicial no tienen costo y no te comprometen a contratar nada.'],
+  ['¿Tengo que contratarlos después?', 'No. La auditoría no te compromete a nada y el reporte es tuyo.'],
   ['¿Sirve para mi producto?', 'Sí, si es un producto digital: SaaS, app, sitio web o MVP, hecho con IA o con desarrollo tradicional.'],
   ['¿Trabajan con empresas de mi país?', 'Sí. Trabajamos de forma remota con startups y empresas de Latinoamérica y de otros países de habla hispana.'],
-  ['¿Cuál es la diferencia entre el diagnóstico y una auditoría UX completa?', 'El diagnóstico es una primera lectura de lo más importante. El servicio completo cubre más flujos y suma investigación con usuarios reales, mediante entrevistas y pruebas de usabilidad.'],
-  ['¿Reemplaza las pruebas con usuarios?', 'No. El diagnóstico es una revisión experta. Las entrevistas y las pruebas de usabilidad con usuarios reales son parte del servicio completo.'],
+  ['¿Cuál es la diferencia entre la auditoría UX gratuita y el servicio completo?', 'La auditoría gratuita es una primera lectura de lo más importante. El servicio completo cubre más flujos y suma investigación con usuarios reales, mediante entrevistas y pruebas de usabilidad.'],
+  ['¿Reemplaza las pruebas con usuarios?', 'No. La auditoría UX es una revisión experta. Las entrevistas y las pruebas de usabilidad con usuarios reales son parte del servicio completo.'],
   ['¿Qué necesitan de mí?', 'La dirección de tu producto, una llamada de 30 minutos y un usuario de prueba si requiere inicio de sesión. Si tienes datos de uso, también ayudan.'],
   ['¿El reporte incluye diseños?', 'No. Incluye hallazgos y prioridades. El diseño de las soluciones se define dentro del servicio completo.'],
 ];
@@ -119,13 +119,13 @@ const jsonLd = [
   {
     '@context': 'https://schema.org',
     '@type': 'Service',
-    name: 'Diagnóstico UX',
-    serviceType: 'Diagnóstico y auditoría UX',
+    name: 'Auditoría UX',
+    serviceType: 'Auditoría UX',
     description: 'Revisión de tu producto digital con un reporte inicial de los problemas de experiencia que conviene resolver primero.',
     url,
     provider: { '@type': 'Organization', name: 'Uxuaria', url: 'https://uxuaria.com' },
     areaServed: ['Latinoamérica', 'España'],
-    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD', description: 'Diagnóstico y reporte inicial sin costo, para proyectos que califican' },
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD', description: 'Auditoría UX y reporte inicial sin costo, para proyectos que califican' },
   },
   {
     '@context': 'https://schema.org',
@@ -133,7 +133,7 @@ const jsonLd = [
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Inicio', item: 'https://uxuaria.com/' },
       { '@type': 'ListItem', position: 2, name: 'Servicios', item: 'https://uxuaria.com/servicios/' },
-      { '@type': 'ListItem', position: 3, name: 'Diagnóstico UX', item: url },
+      { '@type': 'ListItem', position: 3, name: 'Auditoría UX', item: url },
     ],
   },
   {
@@ -144,8 +144,8 @@ const jsonLd = [
 ];
 ---
 <BaseLayout
-  title="Consultoría UX: diagnóstico gratis de tu producto | Uxuaria"
-  description="Consultoría UX para empresas de LATAM y habla hispana. Revisamos tu producto digital y te entregamos un reporte inicial gratis, sin compromiso."
+  title="Auditoría UX gratis de tu producto | Uxuaria"
+  description="Auditoría UX y consultoría UX para empresas de LATAM y habla hispana. Revisamos tu producto digital y te entregamos un reporte inicial gratis, sin compromiso."
   legacyStyles={false}
 >
   <Fragment slot="head">
@@ -165,9 +165,9 @@ const jsonLd = [
           <span class="page-breadcrumb__separator" aria-hidden="true">›</span>
           <a href="/servicios/" class="page-breadcrumb__item">SERVICIOS</a>
           <span class="page-breadcrumb__separator" aria-hidden="true">›</span>
-          <span class="badge service-hero__badge" aria-current="page">Diagnóstico UX</span>
+          <span class="badge service-hero__badge" aria-current="page">Auditoría UX</span>
         </nav>
-        <h1 class="service-hero__title">Diagnóstico UX:<br />descubre qué está frenando a tus usuarios</h1>
+        <h1 class="service-hero__title">Auditoría UX:<br />descubre qué está frenando a tus usuarios</h1>
         <p class="service-hero__lead">Revisamos tu producto, te entregamos un reporte inicial con lo que encontramos y te mostramos qué conviene resolver primero. Sin costo y sin compromiso de contratar nada.</p>
         <div class="service-hero__actions">
           <a href={diagnosisUrl('diagnostico_hero')} class="pill-button service-hero__cta" data-track="cta_diagnostico_hero">Solicita tu diagnóstico gratis</a>
@@ -265,14 +265,14 @@ const jsonLd = [
     <section class="service-section page-container" aria-labelledby="despues-title">
       <div class="service-head">
         <p class="service-head__eyebrow">Después del reporte</p>
-        <h2 class="service-head__title" id="despues-title">Y después del diagnóstico, tú decides</h2>
+        <h2 class="service-head__title" id="despues-title">Y después de la auditoría, tú decides</h2>
         <p class="service-head__text service-head__text--after">El reporte es tuyo: puedes llevarlo a tu equipo y resolverlo por tu cuenta. Si quieres llegar más hondo o que lo resolvamos contigo, el siguiente paso es el servicio completo.</p>
       </div>
       <div class="pro-service">
         <div class="pro-service__intro">
           <img class="pro-service__icon" src="/images/diagnostico-ux/symbol-tulip-inverse.svg" width="41" height="41" alt="" />
           <h3 class="pro-service__title">Servicio pro: investigación con usuarios reales</h3>
-          <p class="pro-service__text">El diagnóstico te muestra lo que vemos como expertos. Con el servicio completo también escuchamos y observamos a tus usuarios. Así, cada decisión se apoya en evidencia y no en suposiciones.</p>
+          <p class="pro-service__text">La auditoría te muestra lo que vemos como expertos. Con el servicio completo también escuchamos y observamos a tus usuarios. Así, cada decisión se apoya en evidencia y no en suposiciones.</p>
         </div>
         {proServices.map((item) => (
           <div class="pro-service__item">
@@ -284,11 +284,11 @@ const jsonLd = [
       </div>
       <div class="comparison-wrap">
         <table class="comparison">
-          <caption class="visually-hidden">Diferencias entre el diagnóstico gratuito y el servicio completo</caption>
+          <caption class="visually-hidden">Diferencias entre la auditoría UX gratuita y el servicio completo</caption>
           <thead>
             <tr>
               <td></td>
-              <th scope="col" class="comparison__head">Diagnóstico gratuito</th>
+              <th scope="col" class="comparison__head">Auditoría gratuita</th>
               <th scope="col" class="comparison__head">Servicio completo (pro)</th>
             </tr>
           </thead>
@@ -296,7 +296,7 @@ const jsonLd = [
             {comparison.map(([label, free, pro]) => (
               <tr class="comparison__row">
                 <th scope="row" class="comparison__label">{label}</th>
-                <td class="comparison__cell" data-label="Diagnóstico gratuito">{free}</td>
+                <td class="comparison__cell" data-label="Auditoría gratuita">{free}</td>
                 <td class="comparison__cell" data-label="Servicio completo (pro)">{pro}</td>
               </tr>
             ))}
@@ -334,7 +334,7 @@ const jsonLd = [
           <ul class="case__received">
             {received.map((item) => <li class="service-item__text">{item}</li>)}
           </ul>
-          <p class="service-item__text case__note">Este caso fue un análisis UX completo, no un diagnóstico gratuito.</p>
+          <p class="service-item__text case__note">Este caso fue un análisis UX completo, no una auditoría gratuita.</p>
         </div>
       </div>
       <div class="case__link">
@@ -389,8 +389,8 @@ const jsonLd = [
 
     <ClosingCta
       title="Descubre qué está frenando a tus usuarios"
-      text="Cuéntanos de tu producto y evaluamos si podemos hacer tu diagnóstico gratuito."
-      label="Solicita tu diagnóstico gratis"
+      text="Cuéntanos de tu producto y evaluamos si podemos hacer tu auditoría UX gratuita."
+      label="Solicita tu auditoría UX gratis"
       href={diagnosisUrl('diagnostico_cierre')}
       track="cta_diagnostico_cierre"
     />
