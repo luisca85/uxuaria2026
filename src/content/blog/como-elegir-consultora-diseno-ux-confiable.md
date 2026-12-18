@@ -5,7 +5,7 @@ description: "Guía para elegir una consultora de diseño UX en LATAM: cómo eva
 excerpt: "Qué revisar antes de contratar: si entiende tu problema de negocio, con qué equipo vas a trabajar y cómo se paga, para reducir el riesgo de tu inversión."
 category: "UX · NEGOCIO"
 pubDate: 2026-11-14
-updatedDate: 2026-12-10
+updatedDate: 2026-12-18
 readingTime: 10
 cover:
   src: "/images/blog/consultora-ux-portada.jpg"
@@ -23,7 +23,7 @@ summary:
   - "Un checklist para usar antes de contratar."
 ---
 
-Una consultora de diseño UX confiable es la que reduce el riesgo de tu inversión. Para lograrlo, entiende tu problema de negocio, trabaja con disposición de servicio, te muestra el equipo que va a trabajar en tu proyecto y te ofrece un esquema de pago previsible, con resultados que puedas verificar. Estas son las cosas que conviene revisar antes de contratar.
+Una consultora de diseño UX confiable es la que reduce el riesgo de tu inversión. Para lograrlo, entiende tu problema de negocio, trabaja con disposición de servicio, te muestra el equipo que va a trabajar en tu proyecto y te ofrece un esquema de pago previsible, con resultados que puedas verificar. Estas son las cosas que conviene revisar antes de contratar una consultoría UX.
 
 ## Qué hace una consultora de diseño UX
 
